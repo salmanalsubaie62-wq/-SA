@@ -1,0 +1,30 @@
+id,product,company,status_dec_2026,category,surfaces,entry_paid_usd_month_reported,price_confidence,mcp_phase1_signal,phase2_tier,key_risk_flag
+B1,OpenAI Codex,OpenAI,GA,B,"desktop app (macOS; Win/Linux unconfirmed), CLI, IDE extension, cloud",20 (via ChatGPT Plus),Medium,Official docs: stdio + Streamable HTTP; bearer/OAuth,1,Credit metering since Apr 2026
+B2,Cursor,Anysphere,GA,B,"IDE, Agents Window, cloud agents, CLI",20,Medium,Not confirmed in Phase 1,1,Upper-tier prices not on official page per reports; metered usage
+B3,Devin Desktop (formerly Windsurf) + Devin,Cognition AI,GA (renamed 2026-06-02),B,"IDE + agent command center, CLI, cloud agents",20,Medium,Not confirmed in Phase 1,1,Rebrand churn; Cascade end-of-life date unconfirmed
+B4,Google Antigravity 2.0,Google,GA (individual); enterprise preview,B,"desktop app, CLI (agy), SDK",0 (free tier with quotas),Low,Not confirmed in Phase 1,1,Quota rules reportedly unpublished; pricing complaints Mar 2026
+B5,GitHub Copilot (coding agent + Copilot app),GitHub / Microsoft,GA (individual sign-ups reportedly paused from 2026-04-20),B,"IDE extensions, Copilot app, cloud coding agent, CLI",10,Medium,MS Learn lists MCP on all tiers,1,Sign-up availability for new individuals
+B6,Kiro,Amazon Web Services,GA,B,"IDE (Code OSS fork), CLI",20,High,Not confirmed in Phase 1,1,2025 pricing backlash; credit opacity
+B7,Factory Droid,Factory,GA,B,"CLI/agent, IDE integrations, remote Droid Computers",20,Medium,Not confirmed,3,Droid 1.0 release claim unverified
+B8,Warp ADE + Oz,Warp,GA (client open-sourced 2026-04-28),B,"terminal ADE, Agent CLI, Oz cloud agents",20,Medium,Not confirmed,3,
+B9,Amp,"Amp, Inc. (ex-Sourcegraph)",GA,B,"CLI, editor extensions",Conflicting,Low,Not confirmed,3,Pricing changed repeatedly in 2026
+B10,JetBrains Air / Junie,JetBrains,Public preview / EAP,B,"standalone app, IDE plugin, Junie CLI",Credits (free promo to end-2026),Medium,ACP host; MCP not confirmed,3,Pre-release
+B11,Zed,Zed Industries,GA,B (host),"editor + ACP external agents",10,High,ACP; MCP not confirmed in Phase 1,3,Agent quality depends on external agent
+B12,"Cline / Kilo Code / OpenCode",Open-source projects,GA (Apache-2.0 / MIT / MIT),B,"VS Code/JetBrains extensions, terminal",0 + model API (BYOK),Medium,Known MCP hosts (verify),3,Cost depends on model provider
+B13,Trae / Trae SOLO,ByteDance,GA,B,"IDE, SOLO agent",3-10,Low,Not confirmed,3,Trust: 2025 telemetry report (The Register)
+B14,Meta Muse Code,Meta,Beta (GA status conflicting),B,CLI (macOS/Linux),Pay-as-you-go,Low,Not confirmed,3,Too new; little evidence
+B15,Mistral Vibe 2.0,Mistral AI,GA,B,open-source CLI,Bundled with Le Chat Pro,Medium,Not confirmed,3,Info dated Jan 2026
+B16,"Qwen Code / Kimi Code CLI",Alibaba / Moonshot AI,GA (open source),B,CLI,Varies,Low,Not confirmed,excluded-low,Qwen free tier discontinued 2026-04-15
+A1,Replit (Agent 4),Replit,GA,A/B hybrid,"browser workspace, terminal, DB, deployments, mobile",20,High,Replit Agent offered as MCP server; client support to verify,2,Platform runtime coupling
+A2,Lovable,Lovable,GA,A,"browser builder, Lovable Cloud (Supabase), GitHub sync",25,Medium,Not confirmed,2,Post-launch backend usage draws credits
+A3,Bolt.new,StackBlitz,GA,A,"browser builder, Bolt Cloud hosting + DB",25,Medium,Not confirmed,2,Token cliff reported
+A4,v0,Vercel,GA (rebuilt Feb 2026),A (leaning hybrid),"browser builder, sandbox runtime, API",30/user,Medium,Not confirmed,2,Token metering backlash
+A5,Base44,Wix,GA,A,"browser builder, built-in backend",Conflicting (16-50),Low,Not confirmed,2,Backend not portable; outage 2026-02-03
+A6,Emergent,Emergent Labs,GA,A,"browser multi-agent builder, mobile",Not confirmed,Low,Not confirmed,2,Company-reported metrics only
+A7,"Rork / Mocha / Anything",various,GA,A,browser builders,Not confirmed,Low,Not confirmed,excluded-low,Thin independent evidence
+X1,Claude Code,Anthropic,GA,B,"CLI, IDE, desktop, web",20 (Claude Pro),Medium,Native,reference-only,Ineligible by brief
+X2,Google Jules,Google,Sunsetting (by 2026-12-31),B,cloud agent,—,—,—,eliminated,Shutting down
+X3,Firebase Studio,Google,Sunsetting (2027-03-22; sign-ups closed 2026-06-22),A/B,browser IDE,—,—,—,eliminated,Shutting down
+X4,Roo Code,Roo Code,Archived (2026-05-15),B,VS Code extension,—,—,—,eliminated,Discontinued
+X5,Augment Code,Augment (assets to Harness),GA (transition),B,"IDE extensions, Auggie CLI",100,Medium,—,eliminated,Corporate transition; above budget
+X6,Xcode 27 agents,Apple,Announced/GA with Xcode 27,B,Xcode,—,—,—,eliminated,Apple platforms only
