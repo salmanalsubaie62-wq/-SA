@@ -78,7 +78,7 @@ price is re-verified in Phase 5.
 | B2 | **Cursor** | Anysphere | GA | Desktop IDE (VS Code fork), Agents Window, cloud agents, CLI | Hobby free. Pro $20 (includes $20 of agent usage at API rates). Pro+ ~$60, Ultra ~$200 (third-party figures) | Expected; not confirmed in Phase 1 snippets | High (existence) · Medium (prices) |
 | B3 | **Devin Desktop (formerly Windsurf) + Devin cloud agents** | Cognition AI | GA (renamed 2 June 2026) | Desktop IDE with agent command center, CLI, cloud agents | Free. Pro $20. Max $200. Teams $40/seat ($80 minimum). Daily/weekly quotas | Not confirmed in Phase 1 | High (rename) · Medium (prices) |
 | B4 | **Google Antigravity 2.0** | Google | GA for individuals (reported global from launch). Enterprise surfaces in preview | Desktop app, CLI (`agy`), SDK | Free individual tier with quotas. Paid tiers through Google AI plans; a $100 Ultra tier was added and the top tier cut from $250 to $200. Enterprise from $30/seat | Not confirmed in Phase 1 | High (launch) · Low (quota rules: reported as unpublished) |
-| B5 | **GitHub Copilot** (coding agent + Copilot app) | GitHub / Microsoft | GA. **New individual Pro/Pro+ sign-ups reported paused from 20 April 2026** (reports conflict) | VS Code/JetBrains/others, Copilot app (desktop), cloud coding agent, CLI | Pro $10. Pro+ $39. Usage-based AI Credits since 1 June 2026 | Microsoft Learn plan table lists MCP on all tiers including Free | High (product) · Low (sign-up status, must verify) |
+| B5 | **GitHub Copilot** (coding agent + Copilot app) | GitHub / Microsoft | GA. Individual sign-ups were paused 20 Apr 2026 and **reopened gradually from 17 Jun 2026** (GitHub changelog; corrected in Phase 2) | VS Code/JetBrains/others, Copilot app (desktop), cloud coding agent, CLI | Pro $10. Pro+ $39. Max $100 (added Jun 2026). Usage-based AI Credits since 1 June 2026 | Microsoft Learn plan table lists MCP on all tiers including Free | High (product) · Medium (sign-up reopening; per-region status not confirmed) |
 | B6 | **Kiro** | Amazon Web Services | GA (preview ended late 2025) | Desktop IDE (Code OSS fork), CLI | Free (50 credits). Pro $20 (1,000). Pro+ $40. Pro Max $100 (added June 2026). Power $200. Add-on credits $0.04 | Not confirmed in Phase 1 | High (tiers from kiro.dev) |
 | B7 | **Factory Droid** | Factory | GA | CLI/agent, IDE integrations, remote "Droid Computers" | Pro $20. Plus $100. Max $200. Rolling rate limits | Not confirmed | Medium. "Droid 1.0, 29 Oct 2026" **unverified** |
 | B8 | **Warp (ADE) + Oz** | Warp | GA. Client open-sourced 28 April 2026 | Terminal-based agentic dev environment, Agent CLI, Oz cloud agents | Free. Build $20 (includes $20 agent usage). Max $200 | Not confirmed | Medium–High |
@@ -130,7 +130,7 @@ price is re-verified in Phase 5.
 | **Cursor** | Named in the brief. The most widely used agentic IDE. $20 entry |
 | **Devin Desktop (ex-Windsurf)** | Named in the brief (as Windsurf). Now includes Devin cloud agents. $20 entry |
 | **Google Antigravity 2.0** | Named in the brief. Free individual tier. Google is moving all its coding products onto it |
-| **GitHub Copilot** | Not named, but a major Category B player. $10 entry, MCP on all tiers. **Must confirm whether individual sign-ups are open** |
+| **GitHub Copilot** | Not named, but a major Category B player. $10 entry, MCP on all tiers. Sign-ups reopened June 2026 (Phase 2 correction) |
 | **Kiro (AWS)** | Not named. GA with a clear tier ladder from $20. Its spec-driven workflow matters for architecture discipline |
 
 ### Tier 2 — Category A comparison set (the brief asks for these explicitly)
@@ -168,8 +168,7 @@ puts the budget at roughly **$16–33 per month**. On that assumption:
 
 1. **Codex:** has the desktop app shipped on Windows? What exactly is the Plus credit allowance, and how many
    real tasks does it buy?
-2. **Copilot:** are individual Pro/Pro+ sign-ups open in December 2026? If not, it cannot be recommended to
-   a new buyer.
+2. **Copilot:** ~~are individual sign-ups open?~~ Answered in Phase 2: reopened gradually from 17 June 2026.
 3. **Antigravity:** published quota numbers, data-use terms for the free tier (is code used for training?),
    and MCP support.
 4. **Devin Desktop:** after the rename, is MCP still supported as it was in Windsurf? What did the end of
@@ -190,5 +189,5 @@ puts the budget at roughly **$16–33 per month**. On that assumption:
 - **High confidence:** which products exist, renames and shutdowns (Windsurf→Devin Desktop, Jules, Firebase
   Studio, Gemini CLI, Roo Code), major launch dates, Kiro and Replit tiers, Codex MCP documentation.
 - **Medium confidence:** most entry prices, which come from multiple third-party trackers that mostly agree.
-- **Low confidence / unverified:** upper-tier prices for Cursor, Base44 and Amp; Copilot sign-up status;
+- **Low confidence / unverified:** upper-tier prices for Cursor, Base44 and Amp;
   Muse Code GA status; Factory Droid 1.0; Antigravity quota rules.

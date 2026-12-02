@@ -25,3 +25,26 @@
 ### Not yet done (by design, belongs to later phases)
 - YouTube investigation, community sentiment, security/trust documents, MCP deep-dive, Cloudflare MCP, hands-on
   testing, KWD conversion with a sourced exchange rate.
+
+## 2026-12-02 — Phase 2
+
+### What was done
+- 46 further web searches covering trust and privacy documentation, security advisories and incidents, MCP
+  documentation, YouTube listings and vendor community forums for the shortlisted products.
+
+### Limitation: same as Phase 1
+- Direct page access was still blocked, so no page was opened and **no YouTube video was watched**. The 35
+  videos in `phase2/youtube_register.csv` are catalogued from search listings only; every row says
+  "watched: No (blocked)" and sponsorship is "not determinable".
+- Reddit could not be reached. Community evidence comes from vendor forums and other pages that the search
+  engine indexed, and is labelled as such.
+
+### Corrections made to Phase 1
+- GitHub Copilot: individual sign-ups were paused on 20 Apr 2026 and reopened gradually from 17 Jun 2026.
+  Updated in `phase1/01_market_discovery.md` and `phase1/candidate_register.csv`.
+- Devin Desktop: the Cascade agent is retired (official docs); Devin Local is the local agent. The exact
+  removal release is single-sourced (Low). Recorded in `phase2/02_evidence_collection.md` §1.
+
+### Interim report
+- Built `ULTIMATE_AI_DEVELOPMENT_PLATFORM_RESEARCH_2026_INTERIM_PHASES_1-2.pdf` (33 pages) from the Phase 1–2
+  notes with `build/build_interim_pdf.py`. All 217 unique source and video URLs are clickable in the PDF.

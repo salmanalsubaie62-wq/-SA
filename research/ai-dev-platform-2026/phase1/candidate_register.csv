@@ -3,7 +3,7 @@ B1,OpenAI Codex,OpenAI,GA,B,"desktop app (macOS; Win/Linux unconfirmed), CLI, ID
 B2,Cursor,Anysphere,GA,B,"IDE, Agents Window, cloud agents, CLI",20,Medium,Not confirmed in Phase 1,1,Upper-tier prices not on official page per reports; metered usage
 B3,Devin Desktop (formerly Windsurf) + Devin,Cognition AI,GA (renamed 2026-06-02),B,"IDE + agent command center, CLI, cloud agents",20,Medium,Not confirmed in Phase 1,1,Rebrand churn; Cascade end-of-life date unconfirmed
 B4,Google Antigravity 2.0,Google,GA (individual); enterprise preview,B,"desktop app, CLI (agy), SDK",0 (free tier with quotas),Low,Not confirmed in Phase 1,1,Quota rules reportedly unpublished; pricing complaints Mar 2026
-B5,GitHub Copilot (coding agent + Copilot app),GitHub / Microsoft,GA (individual sign-ups reportedly paused from 2026-04-20),B,"IDE extensions, Copilot app, cloud coding agent, CLI",10,Medium,MS Learn lists MCP on all tiers,1,Sign-up availability for new individuals
+B5,GitHub Copilot (coding agent + Copilot app),GitHub / Microsoft,GA (sign-ups paused 2026-04-20; reopened from 2026-06-17),B,"IDE extensions, Copilot app, cloud coding agent, CLI",10,Medium,MS Learn lists MCP on all tiers,1,Individual-plan data used for training by default (opt-out)
 B6,Kiro,Amazon Web Services,GA,B,"IDE (Code OSS fork), CLI",20,High,Not confirmed in Phase 1,1,2025 pricing backlash; credit opacity
 B7,Factory Droid,Factory,GA,B,"CLI/agent, IDE integrations, remote Droid Computers",20,Medium,Not confirmed,3,Droid 1.0 release claim unverified
 B8,Warp ADE + Oz,Warp,GA (client open-sourced 2026-04-28),B,"terminal ADE, Agent CLI, Oz cloud agents",20,Medium,Not confirmed,3,

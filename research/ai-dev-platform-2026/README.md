@@ -11,12 +11,18 @@ value for a solo developer moving from AI-generated websites to commercial softw
 | Phase | Scope | Status | Output |
 |---|---|---|---|
 | 1. Discovery | Global candidate market, availability status, category A/B | **Complete (search-based; see limitations)** | [`phase1/01_market_discovery.md`](phase1/01_market_discovery.md), [`phase1/candidate_register.csv`](phase1/candidate_register.csv), [`phase1/sources_phase1.md`](phase1/sources_phase1.md) |
-| 2. Evidence collection | Official docs, YouTube, Reddit/HN/GitHub, reviews | Not started | — |
+| 2. Evidence collection | Official docs, YouTube, Reddit/HN/GitHub, reviews | **Complete (search-based; videos catalogued, not watched)** | [`phase2/02_evidence_collection.md`](phase2/02_evidence_collection.md), [`phase2/youtube_register.csv`](phase2/youtube_register.csv), [`phase2/sources_phase2.md`](phase2/sources_phase2.md) |
 | 3. Technical investigation | Full-stack, MCP, security, testing, deployment, Cloudflare | Not started | — |
 | 4. Practical verification | Same benchmark across tools where legitimate access exists | Not started | — |
 | 5. Comparison | Weighted scoring (100 pts), KWD costing | Not started | — |
 | 6. Final selection | One winner, or a statement that none qualifies | Not started | — |
 | 7. Report | PDF + references + 200-control security framework | Not started | — |
+
+## Interim report
+
+[`ULTIMATE_AI_DEVELOPMENT_PLATFORM_RESEARCH_2026_INTERIM_PHASES_1-2.pdf`](ULTIMATE_AI_DEVELOPMENT_PLATFORM_RESEARCH_2026_INTERIM_PHASES_1-2.pdf)
+covers Phases 1–2 only (33 pages, no winner selected). Rebuild it with `python3 build/build_interim_pdf.py`
+(needs the `markdown` and `pypdf` Python packages and the pre-installed Playwright Chromium).
 
 ## Evidence rules used throughout
 

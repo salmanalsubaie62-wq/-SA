@@ -1,0 +1,2776 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>GLOBAL RESEARCH REPORT 2026 — Interim (Phases 1–2)</title><style>:root {
+  --bg: #16181c;
+  --panel: #1d2025;
+  --panel-2: #23272e;
+  --line: #2f343c;
+  --text: #e6e7ea;
+  --muted: #9aa0aa;
+  --accent: #4fd1c5;
+  --accent-dim: #173b38;
+  --amber: #f2b84b;
+  --red: #ef7b7b;
+  --blue: #7fb3ff;
+}
+
+@page { size: A4; margin: 16mm 0 15mm 0; }
+
+* { box-sizing: border-box; }
+html, body {
+  background: var(--bg);
+  color: var(--text);
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+body {
+  margin: 0;
+  padding: 0 17mm;
+  font-family: "Inter", "DejaVu Sans", sans-serif;
+  font-size: 9.4pt;
+  line-height: 1.5;
+  font-feature-settings: "tnum" 1, "cv11" 1;
+}
+
+a { color: var(--blue); text-decoration: none; }
+a:hover { text-decoration: underline; }
+strong { color: #ffffff; font-weight: 650; }
+em { color: #d8dade; }
+del { color: var(--muted); }
+code {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.86em;
+  background: var(--panel-2);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 0.05em 0.35em;
+  color: #cfe9e6;
+}
+.ref { color: var(--muted); }
+hr { border: none; border-top: 1px solid var(--line); margin: 14pt 0; }
+
+/* ---------- Cover ---------- */
+.cover {
+  height: 262mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 4mm 0 2mm;
+  break-after: page;
+}
+.cover-top {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 8pt;
+  letter-spacing: 0.18em;
+  color: var(--muted);
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 6mm;
+}
+.cover-kicker {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 9pt;
+  letter-spacing: 0.16em;
+  color: var(--accent);
+  margin-bottom: 7mm;
+}
+.cover-title {
+  font-family: "Inter Display", "Inter", sans-serif;
+  font-weight: 800;
+  font-size: 34pt;
+  line-height: 1.06;
+  letter-spacing: -0.01em;
+  margin: 0;
+  color: #ffffff;
+}
+.cover-sub {
+  font-family: "Inter Display", "Inter", sans-serif;
+  font-weight: 300;
+  font-size: 20pt;
+  letter-spacing: 0.06em;
+  color: #c9ccd2;
+  margin-top: 4mm;
+}
+.cover-rule { width: 38mm; height: 2px; background: var(--accent); margin: 9mm 0 7mm; }
+.cover-desc { max-width: 140mm; color: var(--muted); font-size: 10.5pt; line-height: 1.6; }
+.cover-meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  border-top: 1px solid var(--line);
+}
+.cover-meta div {
+  padding: 4.5mm 0 4.5mm;
+  border-bottom: 1px solid var(--line);
+  font-size: 10pt;
+  color: var(--text);
+}
+.cover-meta span {
+  display: block;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 7.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 1.2mm;
+}
+
+/* ---------- Parts & headings ---------- */
+.part, .toc { break-before: page; }
+.part-head { border-bottom: 1px solid var(--line); padding-bottom: 4mm; margin-bottom: 6mm; }
+.part-label {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 8pt;
+  letter-spacing: 0.18em;
+  color: var(--accent);
+  margin-bottom: 2mm;
+}
+h1 {
+  font-family: "Inter Display", "Inter", sans-serif;
+  font-weight: 750;
+  font-size: 21pt;
+  line-height: 1.15;
+  margin: 0;
+  color: #ffffff;
+}
+h2 {
+  font-family: "Inter Display", "Inter", sans-serif;
+  font-weight: 700;
+  font-size: 13.5pt;
+  color: #ffffff;
+  margin: 9mm 0 3mm;
+  padding-top: 1mm;
+  break-after: avoid;
+}
+h3 {
+  font-size: 10.5pt;
+  font-weight: 700;
+  color: var(--accent);
+  margin: 6mm 0 2mm;
+  break-after: avoid;
+}
+p { margin: 0 0 2.6mm; }
+ul, ol { margin: 0 0 3mm; padding-left: 5.5mm; }
+li { margin: 0 0 1.3mm; }
+
+blockquote {
+  margin: 0 0 5mm;
+  padding: 3mm 4.5mm;
+  background: var(--panel);
+  border-left: 3px solid var(--amber);
+  border-radius: 0 6px 6px 0;
+  color: #d9dbe0;
+}
+blockquote p { margin: 0; }
+
+/* ---------- Tables ---------- */
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin: 2mm 0 5mm;
+  font-size: 7.5pt;
+  line-height: 1.38;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+}
+thead { display: table-header-group; }
+th {
+  background: var(--panel-2);
+  color: #ffffff;
+  text-align: left;
+  font-weight: 650;
+  padding: 2.1mm 2mm;
+  border-bottom: 1px solid var(--line);
+  vertical-align: bottom;
+}
+td {
+  padding: 1.8mm 2mm;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+tr { break-inside: avoid; }
+tbody tr:nth-child(even) td { background: #1a1d21; }
+tbody tr:last-child td { border-bottom: none; }
+td a { overflow-wrap: anywhere; }
+td strong { color: #ffffff; }
+td.id, table.yt td:nth-child(1) { white-space: nowrap; color: var(--muted); font-family: "JetBrains Mono", monospace; }
+
+/* ---------- Components ---------- */
+.callout {
+  border-radius: 7px;
+  padding: 3.5mm 4.5mm;
+  margin: 3mm 0 5mm;
+  background: var(--panel);
+  border: 1px solid var(--line);
+}
+.callout.warn { border-left: 3px solid var(--amber); }
+.callout.info { border-left: 3px solid var(--blue); }
+.note { color: var(--muted); font-size: 8.4pt; }
+.diagram { width: 100%; height: auto; margin: 3mm 0 4mm; }
+.findings li { margin-bottom: 2.4mm; }
+.pill {
+  display: inline-block;
+  font-size: 7.4pt;
+  font-weight: 650;
+  padding: 0.2mm 2mm;
+  border-radius: 10px;
+  border: 1px solid;
+}
+.pill.hi { color: #6fe0b0; border-color: #2f6b55; background: #15302a; }
+.pill.md { color: #9cc3ff; border-color: #2f4f7a; background: #172334; }
+.pill.lo { color: var(--amber); border-color: #6e5626; background: #2c2414; }
+.pill.uv { color: var(--red); border-color: #6e3434; background: #2c1717; }
+
+/* ---------- TOC ---------- */
+.toc ul { list-style: none; padding: 0; margin: 0; }
+.toc li { margin: 0; }
+.toc li.t1 a {
+  display: block;
+  padding: 3mm 0 2mm;
+  margin-top: 2mm;
+  border-top: 1px solid var(--line);
+  color: #ffffff;
+  font-weight: 650;
+  font-size: 10.5pt;
+}
+.toc li.t1 a span {
+  display: inline-block;
+  width: 28mm;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 7.5pt;
+  letter-spacing: 0.14em;
+  color: var(--accent);
+  font-weight: 500;
+}
+.toc li.t2 a { display: block; padding: 0.8mm 0 0.8mm 28mm; color: var(--muted); font-size: 9pt; }
+</style></head>
+<body>
+<section class="cover">
+  <div class="cover-top">INDEPENDENT GLOBAL TECHNOLOGY RESEARCH · 2026</div>
+  <div class="cover-main">
+    <div class="cover-kicker">INTERIM REPORT · PHASES 1–2 OF 7</div>
+    <h1 class="cover-title">THE WORLD’S BEST AI SOFTWARE DEVELOPMENT PLATFORM</h1>
+    <div class="cover-sub">GLOBAL RESEARCH REPORT 2026</div>
+    <div class="cover-rule"></div>
+    <p class="cover-desc">Market discovery and evidence collection for selecting one AI development platform
+    for professional full-stack, security-conscious, MCP-enabled software engineering.
+    Claude Code is used as a reference point and is not eligible to win.</p>
+  </div>
+  <div class="cover-meta">
+    <div><span>Research cutoff</span>2 December 2026</div>
+    <div><span>Status</span>Discovery + evidence complete · no winner selected</div>
+    <div><span>Candidates identified</span>29 · 7 in contention</div>
+    <div><span>Evidence base</span>183 written sources · 35 videos catalogued</div>
+  </div>
+</section><section class="toc"><div class="part-head"><div class="part-label">CONTENTS</div><h1>Contents</h1></div><ul><li class="t1"><a href="#exec"><span>SUMMARY</span>Executive summary — status after Phases 1–2</a></li><li class="t2"><a href="#exec-findings">Key findings so far</a></li><li class="t2"><a href="#exec-funnel">Candidate funnel</a></li><li class="t1"><a href="#method"><span>PART I</span>Research methodology and limitations</a></li><li class="t2"><a href="#method-rules">Evidence rules</a></li><li class="t2"><a href="#method-scope">What this interim report does not contain yet</a></li><li class="t2"><a href="#method-log">Research log</a></li><li class="t1"><a href="#p1"><span>PART II</span>Phase 1 — Global market discovery</a></li><li class="t2"><a href="#p1-1-the-market-in-december-2026-six-things-that-changed-this-year">1. The market in December 2026: six things that changed this year</a></li><li class="t2"><a href="#p1-2-category-definitions-used-in-this-research">2. Category definitions used in this research</a></li><li class="t2"><a href="#p1-3-candidate-register">3. Candidate register</a></li><li class="t2"><a href="#p1-4-shortlist-going-into-phase-2">4. Shortlist going into Phase 2</a></li><li class="t2"><a href="#p1-5-budget-lens-provisional-recomputed-in-phase-5">5. Budget lens (provisional, recomputed in Phase 5)</a></li><li class="t2"><a href="#p1-6-open-questions-phase-2-must-answer">6. Open questions Phase 2 must answer</a></li><li class="t2"><a href="#p1-7-confidence-summary-for-phase-1">7. Confidence summary for Phase 1</a></li><li class="t1"><a href="#p2"><span>PART III</span>Phase 2 — Evidence collection</a></li><li class="t2"><a href="#p2-1-corrections-to-phase-1">1. Corrections to Phase 1</a></li><li class="t2"><a href="#p2-2-trust-and-privacy-evidence-what-happens-to-your-code">2. Trust and privacy evidence: what happens to your code?</a></li><li class="t2"><a href="#p2-3-security-track-record-vulnerabilities-and-incidents">3. Security track record: vulnerabilities and incidents</a></li><li class="t2"><a href="#p2-4-mcp-is-support-real-and-documented">4. MCP: is support real and documented?</a></li><li class="t2"><a href="#p2-5-youtube-investigation">5. YouTube investigation</a></li><li class="t2"><a href="#p2-6-developer-community-evidence">6. Developer community evidence</a></li><li class="t2"><a href="#p2-7-independent-research-that-applies-to-all-platforms">7. Independent research that applies to all platforms</a></li><li class="t2"><a href="#p2-8-provisional-observations-after-phase-2-not-scores">8. Provisional observations after Phase 2 (not scores)</a></li><li class="t2"><a href="#p2-9-gaps-carried-to-phase-3">9. Gaps carried to Phase 3</a></li><li class="t1"><a href="#appA"><span>APPENDIX A</span>YouTube register (35 videos)</a></li><li class="t1"><a href="#appB"><span>APPENDIX B</span>Phase 1 sources</a></li><li class="t1"><a href="#appC"><span>APPENDIX C</span>Phase 2 sources</a></li></ul></section>
+<section class="part" id="exec">
+<div class="part-head"><div class="part-label">SUMMARY</div><h1>Executive summary — status after Phases 1–2</h1></div>
+<div class="callout warn"><strong>No winner has been selected yet.</strong> This interim report covers market
+discovery and evidence collection. Technical comparison, hands-on testing, weighted scoring, the 200-control
+security framework and the final recommendation come in Phases 3–7.</div>
+
+<svg class="diagram" viewBox="0 0 700 94" xmlns="http://www.w3.org/2000/svg" role="img"
+     aria-label="Seven research phases, phases one and two complete">
+  <defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 z" fill="#5b6270"/></marker></defs>
+  <rect x="8" y="30" width="86" height="56" rx="8" fill="#173b38" stroke="#4fd1c5" stroke-width="1.4"/><text x="51.0" y="52" fill="#4fd1c5" font-size="10" font-family="JetBrains Mono" text-anchor="middle">PHASE 1</text><text x="51.0" y="70" fill="#e8e9eb" font-size="12" font-family="Inter" font-weight="600" text-anchor="middle">Discovery</text><line x1="95" y1="58" x2="104" y2="58" stroke="#5b6270" stroke-width="1.4" marker-end="url(#arr)"/><rect x="106" y="30" width="86" height="56" rx="8" fill="#173b38" stroke="#4fd1c5" stroke-width="1.4"/><text x="149.0" y="52" fill="#4fd1c5" font-size="10" font-family="JetBrains Mono" text-anchor="middle">PHASE 2</text><text x="149.0" y="70" fill="#e8e9eb" font-size="12" font-family="Inter" font-weight="600" text-anchor="middle">Evidence</text><line x1="193" y1="58" x2="202" y2="58" stroke="#5b6270" stroke-width="1.4" marker-end="url(#arr)"/><rect x="204" y="30" width="86" height="56" rx="8" fill="#1f2228" stroke="#3a3f48" stroke-width="1.4"/><text x="247.0" y="52" fill="#3a3f48" font-size="10" font-family="JetBrains Mono" text-anchor="middle">PHASE 3</text><text x="247.0" y="70" fill="#9aa0aa" font-size="12" font-family="Inter" font-weight="600" text-anchor="middle">Technical</text><line x1="291" y1="58" x2="300" y2="58" stroke="#5b6270" stroke-width="1.4" marker-end="url(#arr)"/><rect x="302" y="30" width="86" height="56" rx="8" fill="#1f2228" stroke="#3a3f48" stroke-width="1.4"/><text x="345.0" y="52" fill="#3a3f48" font-size="10" font-family="JetBrains Mono" text-anchor="middle">PHASE 4</text><text x="345.0" y="70" fill="#9aa0aa" font-size="12" font-family="Inter" font-weight="600" text-anchor="middle">Hands-on</text><line x1="389" y1="58" x2="398" y2="58" stroke="#5b6270" stroke-width="1.4" marker-end="url(#arr)"/><rect x="400" y="30" width="86" height="56" rx="8" fill="#1f2228" stroke="#3a3f48" stroke-width="1.4"/><text x="443.0" y="52" fill="#3a3f48" font-size="10" font-family="JetBrains Mono" text-anchor="middle">PHASE 5</text><text x="443.0" y="70" fill="#9aa0aa" font-size="12" font-family="Inter" font-weight="600" text-anchor="middle">Scoring</text><line x1="487" y1="58" x2="496" y2="58" stroke="#5b6270" stroke-width="1.4" marker-end="url(#arr)"/><rect x="498" y="30" width="86" height="56" rx="8" fill="#1f2228" stroke="#3a3f48" stroke-width="1.4"/><text x="541.0" y="52" fill="#3a3f48" font-size="10" font-family="JetBrains Mono" text-anchor="middle">PHASE 6</text><text x="541.0" y="70" fill="#9aa0aa" font-size="12" font-family="Inter" font-weight="600" text-anchor="middle">Selection</text><line x1="585" y1="58" x2="594" y2="58" stroke="#5b6270" stroke-width="1.4" marker-end="url(#arr)"/><rect x="596" y="30" width="86" height="56" rx="8" fill="#1f2228" stroke="#3a3f48" stroke-width="1.4"/><text x="639.0" y="52" fill="#3a3f48" font-size="10" font-family="JetBrains Mono" text-anchor="middle">PHASE 7</text><text x="639.0" y="70" fill="#9aa0aa" font-size="12" font-family="Inter" font-weight="600" text-anchor="middle">Report</text><text x="8" y="16" fill="#4fd1c5" font-size="10.5" font-family="Inter" font-weight="600">● COMPLETE (this report)</text><text x="190" y="16" fill="#9aa0aa" font-size="10.5" font-family="Inter">○ NEXT</text>
+</svg>
+
+<h2 id="exec-findings">Key findings so far</h2>
+<ol class="findings">
+<li><strong>The market changed shape in 2026.</strong> Windsurf is now <em>Devin Desktop</em> (2 June 2026).
+Google is closing Jules and Firebase Studio and moving everything onto Antigravity 2.0. Roo Code was archived.
+Augment Code's core is moving to Harness. <strong>How stable the vendor is now counts as part of trust.</strong></li>
+<li><strong>Every major platform now charges by usage.</strong> The $20 headline price is the minimum, not the real cost.
+User forums for Cursor, Codex and Antigravity are full of complaints about limits. Antigravity's are the most severe:
+multi-day lockouts, and Google confirmed new weekly limits after users had paid.</li>
+<li><strong>For an individual buyer, privacy defaults differ sharply.</strong> Kiro (paid tiers) and Cursor (Privacy Mode)
+give the clearest written no-training guarantees. Codex Plus can be made private, but only with two separate
+opt-outs. GitHub Copilot's individual plans train on your data by default since April 2026. Devin and Antigravity
+publish contradictory statements.</li>
+<li><strong>Every agentic tool has a vulnerability history.</strong> Prompt injection leading to approval bypass affects
+Codex, Cursor, Antigravity, Kiro and Copilot. The difference between vendors is transparency. OpenAI and AWS publish
+formal advisories with fixed versions. Google first described a data-exfiltration path as a "known issue".</li>
+<li><strong>Website builders failed at the platform level.</strong> Lovable had two exposures, the second left open
+48 days and initially denied. Base44 had an authentication bypass on private apps, and Vercel had a 2026 breach
+that exposed environment variables. When the platform holds your database and secrets, its mistakes become yours.</li>
+<li><strong>MCP is now standard.</strong> Every core candidate has official MCP documentation with OAuth and per-tool
+approval. The differences that matter are governance controls (allowlists, registries, logs), not whether MCP exists.</li>
+<li><strong>Independent research says verification is not optional.</strong> Veracode (October 2026) finds even
+improved models produce vulnerable code in about 38% of tasks on average. METR found experienced developers'
+sense of how much AI speeds them up is unreliable. Whatever platform wins, independent scanning and testing
+are required.</li>
+</ol>
+<h2 id="exec-funnel">Candidate funnel</h2>
+
+<svg class="diagram" viewBox="0 0 700 190" xmlns="http://www.w3.org/2000/svg" role="img"
+     aria-label="Candidate funnel from 29 identified to 7 in contention">
+  <rect x="10"  y="10"  width="680" height="40" rx="6" fill="#1f2228" stroke="#3a3f48"/>
+  <text x="26" y="35" fill="#e8e9eb" font-family="Inter" font-size="13" font-weight="600">29 products identified</text>
+  <text x="674" y="35" fill="#9aa0aa" font-family="Inter" font-size="11" text-anchor="end">Phase 1 · incl. 6 eliminated (shut down, archived, out of scope) + Claude Code reference</text>
+  <rect x="80"  y="60"  width="540" height="40" rx="6" fill="#1f2228" stroke="#3a3f48"/>
+  <text x="96" y="85" fill="#e8e9eb" font-family="Inter" font-size="13" font-weight="600">12 shortlisted for evidence</text>
+  <text x="604" y="85" fill="#9aa0aa" font-family="Inter" font-size="11" text-anchor="end">6 engineering platforms + 6 website/app builders</text>
+  <rect x="150" y="110" width="400" height="40" rx="6" fill="#173b38" stroke="#4fd1c5"/>
+  <text x="166" y="135" fill="#e8e9eb" font-family="Inter" font-size="13" font-weight="600">7 in contention for Phase 3</text>
+  <text x="534" y="135" fill="#4fd1c5" font-family="Inter" font-size="11" text-anchor="end">core 5 + Antigravity + Replit</text>
+  <text x="350" y="176" fill="#9aa0aa" font-family="Inter" font-size="11" text-anchor="middle">Core 5: Codex · Cursor · Kiro · GitHub Copilot · Devin Desktop  —  reference set: Lovable · Bolt · v0 · Base44</text>
+</svg>
+
+<div class="callout info"><strong>Evidence limitation.</strong> This research environment blocks direct web access.
+No YouTube video was watched and no page was opened in a browser. Evidence comes from search-engine results,
+including indexed text from official documentation. Every claim carries a confidence label (High / Medium / Low /
+Unverified). Phase 2 should be repeated with direct access before the final report.</div>
+</section>
+
+<section class="part" id="method">
+<div class="part-head"><div class="part-label">PART I</div><h1>Research methodology and limitations</h1></div>
+<h2 id="method-rules">Evidence rules</h2>
+<ul>
+<li>Source priority follows the brief: official technical documentation → official security documentation →
+independent audits → hands-on testing → detailed demonstrations → independent reviews → GitHub → community →
+journalism → marketing.</li>
+<li><strong>Confidence labels:</strong> <span class="pill hi">High</span> official source, or several independent sources
+agree · <span class="pill md">Medium</span> credible secondary sources agree · <span class="pill lo">Low</span> a single
+secondary source, or sources conflict · <span class="pill uv">Unverified</span> claimed but not confirmed.</li>
+<li>Facts, reported experiences, analysis and conclusions are kept separate. No invented prices, certifications,
+benchmarks, MCP support or test results. A missing value is written as "not found" or "not confirmed".</li>
+<li><strong>Category A</strong> (AI website/app generators) and <strong>Category B</strong> (AI software engineering
+platforms) are judged against the same weighted framework. A generator does not earn points for visual polish
+if its backend is weak or not portable.</li>
+</ul>
+<h2 id="method-scope">What this interim report does not contain yet</h2>
+<ul>
+<li>Weighted scores (Phase 5). Scores are deliberately withheld until technical and hands-on evidence exists.</li>
+<li>The 200+ control security framework (Phase 7, built during Phase 3).</li>
+<li>Hands-on benchmark results (Phase 4). None have been run, and none are implied.</li>
+<li>KWD pricing from a sourced exchange rate (Phase 5).</li>
+</ul>
+<h2 id="method-log">Research log</h2>
+<h3 id="log-2026-12-02-phase-1">2026-12-02 — Phase 1</h3>
+<h3 id="log-what-worked">What worked</h3>
+<ul>
+<li>Web search (search-engine results and snippets, including indexed text from official documentation pages)
+  worked normally. 39 search queries were run.</li>
+</ul>
+<h3 id="log-limitation-direct-page-access-blocked">Limitation: direct page access blocked</h3>
+<ul>
+<li>Opening pages directly failed for every external site tried. The page fetcher returned DNS failures
+  (<code>ENOTFOUND</code>), and <code>curl</code> from the container returned no response. Sites tried: cursor.com,
+  developers.openai.com, docs.github.com, devin.ai, docs.devin.ai, cognition.ai, antigravity.google,
+  replit.com, lovable.dev, bolt.new, base44.com, v0.app, youtube.com, reddit.com.</li>
+<li>Cause: the cloud environment's network policy is "limited" with no extra allowed hosts. This is a
+  configuration setting, not an outage.</li>
+<li>Effect on Phase 1: availability, ownership and pricing facts come from search results. Where an
+  official page was indexed by the search engine (e.g. developers.openai.com/codex/mcp, docs.replit.com,
+  kiro.dev, firebase.google.com, zed.dev, warp.dev newsroom, blog.jetbrains.com, github.blog), its text was
+  used and labelled as an official source. Pricing is labelled Medium/Low confidence unless an official page
+  confirmed it in the snippet.</li>
+<li>Effect on later phases: Phase 2 (YouTube, Reddit, official security and trust pages) and Phase 4 (hands-on
+  tests) need direct web access. Without it, YouTube evidence would be limited to search-engine summaries,
+  and that limitation would be stated in the report.</li>
+</ul>
+<h3 id="log-not-yet-done-by-design-belongs-to-later-phases">Not yet done (by design, belongs to later phases)</h3>
+<ul>
+<li>YouTube investigation, community sentiment, security/trust documents, MCP deep-dive, Cloudflare MCP, hands-on
+  testing, KWD conversion with a sourced exchange rate.</li>
+</ul></section><section class="part" id="p1"><div class="part-head"><div class="part-label">PART II</div><h1>Phase 1 — Global market discovery</h1></div>
+<p>Research date: 2 December 2026 · Method: 39 web searches across vendor documentation, vendor blogs, trade
+press (TechCrunch, The Register, InfoWorld, VentureBeat, The New Stack, The Next Web, TechRepublic) and
+third-party pricing trackers. Direct page access was blocked for this phase (see <code>../research_log.md</code>), so
+every row below carries a confidence label. Sources are in <span class="ref"><code>sources_phase1.md</code></span>.</p>
+<blockquote>
+<p><strong>Scope of this phase:</strong> who exists, who is actually available, who owns them, and which category they
+belong to. Phase 1 does <strong>not</strong> rank quality, security or value. That comes in Phases 2–5.</p>
+</blockquote>
+<hr />
+<h2 id="p1-1-the-market-in-december-2026-six-things-that-changed-this-year">1. The market in December 2026: six things that changed this year</h2>
+<p>These shape the whole investigation, because several products the brief names have been renamed, merged
+or shut down since 2025.</p>
+<ol>
+<li><strong>Windsurf no longer exists under that name.</strong> Cognition (maker of Devin, which bought Windsurf in July
+   2025) renamed the Windsurf IDE to <strong>Devin Desktop</strong> on 2 June 2026. It shipped as an over-the-air update
+   and settings carry over. It is now the local front end for Devin's cloud agents. <em>(High: Cognition blog
+   post title, Cognition docs FAQ, several trade reports agree.)</em> In this research "Windsurf" means Devin
+   Desktop.</li>
+<li><strong>Google is consolidating on Antigravity.</strong> Antigravity 2.0 launched at Google I/O on 19 May 2026 with a
+   standalone desktop app, a CLI (<code>agy</code>) and an SDK. Google's other coding products are closing:
+   - <strong>Jules</strong> (async coding agent) is being wound down by 31 December 2026.
+   - <strong>Firebase Studio</strong> stopped accepting new sign-ups on 22 June 2026 and closes on 22 March 2027
+     (Google's official migration page).
+   - <strong>Gemini CLI</strong> stopped serving free and individual accounts on 18 June 2026.
+   <em>(High.)</em></li>
+<li><strong>Every major tool now puts agents first.</strong> Each of these launched an interface built around running
+   several agents in parallel: Cursor 3 (2 April 2026), Devin Desktop (June), Antigravity 2.0 (May), the
+   GitHub Copilot app (Build, June; extended at Universe, 28–29 October) and the OpenAI Codex desktop app
+   (2 February). <em>(High.)</em></li>
+<li><strong>Almost everyone moved to usage metering in 2026.</strong> Codex (credits since April 2026), Cursor
+   (dollar-denominated agent allowance), GitHub Copilot (AI Credits since 1 June 2026), Devin/Windsurf
+   (daily and weekly quotas), v0 (tokens), Replit (credits) and Lovable/Bolt (credits or tokens) all charge
+   this way now. <strong>The headline monthly price is a floor, not the real cost.</strong> Phase 5 has to model real
+   usage. <em>(High that metering is universal. The individual numbers have Medium confidence.)</em></li>
+<li><strong>Smaller players are consolidating or disappearing.</strong>
+   - Roo Code's repository was archived on 15 May 2026.
+   - Augment Code announced on 8 October 2026 that its Cosmos platform, Auggie CLI and Context Engine are
+     joining Harness.
+   - Amp spun out of Sourcegraph in December 2025 and changed its pricing several times in 2026.
+   <strong>Vendor stability is a real trust factor</strong>, not a theoretical one. <em>(Medium–High.)</em></li>
+<li><strong>New large entrants appeared.</strong>
+   - Meta: Muse Code, beta from 5 August 2026.
+   - JetBrains: Air, public preview March 2026, Early Access in its IDEs October 2026.
+   - AWS: Kiro (now has 4 paid tiers) and its "Kiro Crew" team workflows (Low confidence).
+   - Factory: Droid.
+   - Warp: open-sourced its agentic environment (April 2026) and launched Oz cloud agents (February 2026).</li>
+</ol>
+<hr />
+<h2 id="p1-2-category-definitions-used-in-this-research">2. Category definitions used in this research</h2>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Definition</th>
+<th>Typical signs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A — AI website/app generator</strong></td>
+<td>Turns prompts into a hosted app quickly. Visual-first. The platform owns the runtime, database and deploy pipeline.</td>
+<td>Browser-only, built-in hosting, one-click deploy, credits per message, limited terminal and test control</td>
+</tr>
+<tr>
+<td><strong>B — AI software engineering platform</strong></td>
+<td>Works on a real codebase that you own: reads and edits many files, runs the terminal, git, tests and builds, debugs, and connects to external tools.</td>
+<td>Local or cloud agent on your repo, terminal access, git/PR workflow, MCP, test running, no runtime lock-in</td>
+</tr>
+<tr>
+<td><strong>A/B hybrid</strong></td>
+<td>A hosted builder with real engineering features (terminal, git sync, tests), or an engineering tool with a hosted runtime.</td>
+<td>Both columns partly true</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="p1-3-candidate-register">3. Candidate register</h2>
+<p>Status key: <strong>GA</strong> = generally available · <strong>Public preview/beta</strong> = open to the public but labelled
+pre-release · <strong>EAP</strong> = early access programme · <strong>Sunsetting</strong> = announced shutdown · <strong>Archived</strong> =
+discontinued.</p>
+<p>Prices are the <strong>entry paid tier in USD/month as reported</strong>, with Medium confidence unless marked. Every
+price is re-verified in Phase 5.</p>
+<h3 id="p1-31-category-b-engineering-platforms-main-contest">3.1 Category B — engineering platforms (main contest)</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Product</th>
+<th>Company (owner)</th>
+<th>Status (Dec 2026)</th>
+<th>Surfaces</th>
+<th>Entry paid tier (reported)</th>
+<th>MCP (Phase 1 signal)</th>
+<th>Confidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="id">B1</td>
+<td><strong>OpenAI Codex</strong></td>
+<td>OpenAI</td>
+<td>GA</td>
+<td>Desktop app (macOS Feb 2026; Windows/Linux not confirmed), CLI, IDE extension, cloud tasks</td>
+<td>Included in ChatGPT Plus $20. Pro $100 / $200. Business $25/user. Free/Go tiers have limited access. Credits since April 2026</td>
+<td><strong>Documented officially:</strong> <code>config.toml</code>, local stdio and Streamable HTTP servers, bearer and OAuth auth, <code>codex mcp add/list/login</code></td>
+<td>High (existence, MCP) · Medium (prices)</td>
+</tr>
+<tr>
+<td class="id">B2</td>
+<td><strong>Cursor</strong></td>
+<td>Anysphere</td>
+<td>GA</td>
+<td>Desktop IDE (VS Code fork), Agents Window, cloud agents, CLI</td>
+<td>Hobby free. Pro $20 (includes $20 of agent usage at API rates). Pro+ ~$60, Ultra ~$200 (third-party figures)</td>
+<td>Expected; not confirmed in Phase 1 snippets</td>
+<td>High (existence) · Medium (prices)</td>
+</tr>
+<tr>
+<td class="id">B3</td>
+<td><strong>Devin Desktop (formerly Windsurf) + Devin cloud agents</strong></td>
+<td>Cognition AI</td>
+<td>GA (renamed 2 June 2026)</td>
+<td>Desktop IDE with agent command center, CLI, cloud agents</td>
+<td>Free. Pro $20. Max $200. Teams $40/seat ($80 minimum). Daily/weekly quotas</td>
+<td>Not confirmed in Phase 1</td>
+<td>High (rename) · Medium (prices)</td>
+</tr>
+<tr>
+<td class="id">B4</td>
+<td><strong>Google Antigravity 2.0</strong></td>
+<td>Google</td>
+<td>GA for individuals (reported global from launch). Enterprise surfaces in preview</td>
+<td>Desktop app, CLI (<code>agy</code>), SDK</td>
+<td>Free individual tier with quotas. Paid tiers through Google AI plans; a $100 Ultra tier was added and the top tier cut from $250 to $200. Enterprise from $30/seat</td>
+<td>Not confirmed in Phase 1</td>
+<td>High (launch) · Low (quota rules: reported as unpublished)</td>
+</tr>
+<tr>
+<td class="id">B5</td>
+<td><strong>GitHub Copilot</strong> (coding agent + Copilot app)</td>
+<td>GitHub / Microsoft</td>
+<td>GA. Individual sign-ups were paused 20 Apr 2026 and <strong>reopened gradually from 17 Jun 2026</strong> (GitHub changelog; corrected in Phase 2)</td>
+<td>VS Code/JetBrains/others, Copilot app (desktop), cloud coding agent, CLI</td>
+<td>Pro $10. Pro+ $39. Max $100 (added Jun 2026). Usage-based AI Credits since 1 June 2026</td>
+<td>Microsoft Learn plan table lists MCP on all tiers including Free</td>
+<td>High (product) · Medium (sign-up reopening; per-region status not confirmed)</td>
+</tr>
+<tr>
+<td class="id">B6</td>
+<td><strong>Kiro</strong></td>
+<td>Amazon Web Services</td>
+<td>GA (preview ended late 2025)</td>
+<td>Desktop IDE (Code OSS fork), CLI</td>
+<td>Free (50 credits). Pro $20 (1,000). Pro+ $40. Pro Max $100 (added June 2026). Power $200. Add-on credits $0.04</td>
+<td>Not confirmed in Phase 1</td>
+<td>High (tiers from kiro.dev)</td>
+</tr>
+<tr>
+<td class="id">B7</td>
+<td><strong>Factory Droid</strong></td>
+<td>Factory</td>
+<td>GA</td>
+<td>CLI/agent, IDE integrations, remote "Droid Computers"</td>
+<td>Pro $20. Plus $100. Max $200. Rolling rate limits</td>
+<td>Not confirmed</td>
+<td>Medium. "Droid 1.0, 29 Oct 2026" <strong>unverified</strong></td>
+</tr>
+<tr>
+<td class="id">B8</td>
+<td><strong>Warp (ADE) + Oz</strong></td>
+<td>Warp</td>
+<td>GA. Client open-sourced 28 April 2026</td>
+<td>Terminal-based agentic dev environment, Agent CLI, Oz cloud agents</td>
+<td>Free. Build $20 (includes $20 agent usage). Max $200</td>
+<td>Not confirmed</td>
+<td>Medium–High</td>
+</tr>
+<tr>
+<td class="id">B9</td>
+<td><strong>Amp</strong></td>
+<td>Amp, Inc. (spun out of Sourcegraph, Dec 2025)</td>
+<td>GA, pricing unstable</td>
+<td>CLI, editor extensions</td>
+<td>Conflicting (pay-as-you-go at zero markup vs $20 individual). Free tier reported paused</td>
+<td>Not confirmed</td>
+<td>Low</td>
+</tr>
+<tr>
+<td class="id">B10</td>
+<td><strong>JetBrains Air / Junie</strong></td>
+<td>JetBrains</td>
+<td>Public preview (Mar 2026), EAP in IDEs (Oct 2026)</td>
+<td>Standalone app + IDE plugin, Junie CLI. Hosts Codex, Claude Agent, Gemini CLI, Junie</td>
+<td>AI credits (1 credit = $1 of provider cost). Free promo to end of 2026</td>
+<td>ACP-based host; MCP not confirmed</td>
+<td>High (preview status)</td>
+</tr>
+<tr>
+<td class="id">B11</td>
+<td><strong>Zed</strong></td>
+<td>Zed Industries</td>
+<td>GA</td>
+<td>Editor; external agents through ACP</td>
+<td>Free editor. Pro $10 (includes $5 of tokens)</td>
+<td>ACP (open protocol); MCP not confirmed in Phase 1</td>
+<td>High (zed.dev)</td>
+</tr>
+<tr>
+<td class="id">B12</td>
+<td><strong>Open-source agents: Cline, Kilo Code, OpenCode</strong></td>
+<td>Cline Bot Inc. / Kilo Code / OpenCode community</td>
+<td>GA, open source (Apache-2.0 / MIT / MIT)</td>
+<td>VS Code/JetBrains extensions, terminal</td>
+<td>Free software; you pay the model provider (bring your own key)</td>
+<td>Cline and Kilo are known MCP hosts; to verify in Phase 3</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td class="id">B13</td>
+<td><strong>Trae / Trae SOLO</strong></td>
+<td>ByteDance</td>
+<td>GA</td>
+<td>Desktop IDE, SOLO web/desktop agent</td>
+<td>Reported $3–$10 entry</td>
+<td>Not confirmed</td>
+<td>Medium. <strong>Trust flag:</strong> 2025 report of telemetry continuing with tracking disabled (The Register)</td>
+</tr>
+<tr>
+<td class="id">B14</td>
+<td><strong>Meta Muse Code</strong></td>
+<td>Meta</td>
+<td>Beta from 5 Aug 2026; one report says it left beta within a month (conflicting)</td>
+<td>CLI (macOS/Linux), Meta Model API</td>
+<td>Pay-as-you-go</td>
+<td>Not confirmed</td>
+<td>Low (status)</td>
+</tr>
+<tr>
+<td class="id">B15</td>
+<td><strong>Mistral Vibe 2.0</strong></td>
+<td>Mistral AI</td>
+<td>GA (Jan 2026)</td>
+<td>Open-source CLI (Devstral models)</td>
+<td>Bundled with Le Chat Pro/Team; API pay-as-you-go</td>
+<td>Not confirmed</td>
+<td>Medium (info dated Jan 2026)</td>
+</tr>
+<tr>
+<td class="id">B16</td>
+<td><strong>Qwen Code / Kimi Code CLI</strong></td>
+<td>Alibaba / Moonshot AI</td>
+<td>GA, open source (Apache-2.0)</td>
+<td>CLI</td>
+<td>Qwen free OAuth tier discontinued 15 Apr 2026; Kimi free or ~$19</td>
+<td>Not confirmed</td>
+<td>Low–Medium</td>
+</tr>
+<tr>
+<td>—</td>
+<td><strong>Augment Code</strong></td>
+<td>Augment (core assets moving to Harness)</td>
+<td>GA but in corporate transition</td>
+<td>IDE extensions, Auggie CLI</td>
+<td>Business $100</td>
+<td>—</td>
+<td>Medium</td>
+</tr>
+</tbody>
+</table>
+<h3 id="p1-32-category-a-and-ab-hybrids-generators-and-hosted-builders">3.2 Category A and A/B hybrids — generators and hosted builders</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Product</th>
+<th>Company (owner)</th>
+<th>Status</th>
+<th>Category</th>
+<th>Entry paid tier (reported)</th>
+<th>Backend / portability signal</th>
+<th>Confidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="id">A1</td>
+<td><strong>Replit (Agent 4)</strong></td>
+<td>Replit</td>
+<td>GA (Agent 4 launched 11 Mar 2026)</td>
+<td><strong>A/B hybrid</strong>: real workspace, terminal, database, deployments</td>
+<td>Core $20 (cut from $25 on 25 Feb 2026). Pro $100</td>
+<td>Built-in database with 7-day restore on Core. Security Agent (Apr 2026). Replit Agent offered as an MCP server on Google Cloud Marketplace</td>
+<td>High (official changelog and blog)</td>
+</tr>
+<tr>
+<td class="id">A2</td>
+<td><strong>Lovable</strong></td>
+<td>Lovable</td>
+<td>GA</td>
+<td>A, leaning hybrid</td>
+<td>Pro ~$25. Business ~$50</td>
+<td>Lovable Cloud backend runs on Supabase. GitHub sync. Backend usage draws from credits after launch</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td class="id">A3</td>
+<td><strong>Bolt.new</strong></td>
+<td>StackBlitz</td>
+<td>GA</td>
+<td>A</td>
+<td>Pro $25 (some sources say $20). Teams $30/member</td>
+<td>Bolt Cloud hosting and built-in database; database provider choice on paid tiers</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td class="id">A4</td>
+<td><strong>v0</strong></td>
+<td>Vercel</td>
+<td>GA (rebuilt Feb 2026 on a sandbox runtime)</td>
+<td>A, leaning hybrid</td>
+<td>Team/Plus $30/user. Business $100/user. Token-metered</td>
+<td>Full-stack sandbox, API routes, Supabase connections; permission modes Ask/Auto/Full (reported)</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td class="id">A5</td>
+<td><strong>Base44</strong></td>
+<td>Wix (acquired June 2025)</td>
+<td>GA</td>
+<td>A</td>
+<td>Reported between $16 and $50 entry (sources conflict)</td>
+<td><strong>Backend not portable:</strong> exported code still depends on Base44 for data, auth and functions. Outage of 2 h 53 min on 3 Feb 2026</td>
+<td>Medium (lock-in) · Low (prices)</td>
+</tr>
+<tr>
+<td class="id">A6</td>
+<td><strong>Emergent</strong></td>
+<td>Emergent Labs</td>
+<td>GA. $130M Series C (July 2026)</td>
+<td>A</td>
+<td>Not confirmed</td>
+<td>Multi-agent builder producing React/Next.js + Node/Python; mobile apps</td>
+<td>Medium (company-reported)</td>
+</tr>
+<tr>
+<td class="id">A7</td>
+<td><strong>Rork</strong>, <strong>Mocha</strong>, <strong>Anything</strong></td>
+<td>various</td>
+<td>GA</td>
+<td>A (Rork is mobile-first)</td>
+<td>Not confirmed</td>
+<td>Thin independent evidence</td>
+<td>Low</td>
+</tr>
+</tbody>
+</table>
+<h3 id="p1-33-eliminated-at-discovery-not-available-or-out-of-scope">3.3 Eliminated at discovery (not available, or out of scope)</h3>
+<table>
+<thead>
+<tr>
+<th>Product</th>
+<th>Reason</th>
+<th>Confidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Claude Code</strong></td>
+<td>Reference point only; excluded from winning by the brief</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>Google Jules</strong></td>
+<td>Being wound down by 31 Dec 2026; Google points users to Antigravity</td>
+<td>High</td>
+</tr>
+<tr>
+<td><strong>Firebase Studio</strong></td>
+<td>Sign-ups closed 22 Jun 2026; shuts 22 Mar 2027</td>
+<td>High (official Google doc)</td>
+</tr>
+<tr>
+<td><strong>Windsurf (as a separate product)</strong></td>
+<td>Became Devin Desktop; evaluated as B3</td>
+<td>High</td>
+</tr>
+<tr>
+<td><strong>Roo Code</strong></td>
+<td>Repository archived 15 May 2026; users pointed to Cline or Kilo Code</td>
+<td>Medium–High</td>
+</tr>
+<tr>
+<td><strong>Gemini CLI (individual tier)</strong></td>
+<td>Retired for free and individual accounts 18 Jun 2026; replaced by Antigravity CLI</td>
+<td>High</td>
+</tr>
+<tr>
+<td><strong>Xcode 27 agents</strong></td>
+<td>Apple-platform development only; the brief is web and full-stack</td>
+<td>High</td>
+</tr>
+<tr>
+<td><strong>Augment Code</strong></td>
+<td>Core platform moving to Harness (Oct 2026). $100 entry is far above budget. Too much uncertainty to justify deep evaluation; revisit only if Phase 2 shows a stable product</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td><strong>Rork / Mocha / Anything</strong></td>
+<td>Mobile-first or too little independent evidence for a commercial-grade recommendation</td>
+<td>Low–Medium</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="p1-4-shortlist-going-into-phase-2">4. Shortlist going into Phase 2</h2>
+<h3 id="p1-tier-1-full-investigation-youtube-community-trust-security-mcp-pricing">Tier 1 — full investigation (YouTube, community, trust, security, MCP, pricing)</h3>
+<table>
+<thead>
+<tr>
+<th>Candidate</th>
+<th>Why it is on the list</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>OpenAI Codex</strong></td>
+<td>Named in the brief. GA on every surface. MCP is documented officially. Included in a $20 plan</td>
+</tr>
+<tr>
+<td><strong>Cursor</strong></td>
+<td>Named in the brief. The most widely used agentic IDE. $20 entry</td>
+</tr>
+<tr>
+<td><strong>Devin Desktop (ex-Windsurf)</strong></td>
+<td>Named in the brief (as Windsurf). Now includes Devin cloud agents. $20 entry</td>
+</tr>
+<tr>
+<td><strong>Google Antigravity 2.0</strong></td>
+<td>Named in the brief. Free individual tier. Google is moving all its coding products onto it</td>
+</tr>
+<tr>
+<td><strong>GitHub Copilot</strong></td>
+<td>Not named, but a major Category B player. $10 entry, MCP on all tiers. Sign-ups reopened June 2026 (Phase 2 correction)</td>
+</tr>
+<tr>
+<td><strong>Kiro (AWS)</strong></td>
+<td>Not named. GA with a clear tier ladder from $20. Its spec-driven workflow matters for architecture discipline</td>
+</tr>
+</tbody>
+</table>
+<h3 id="p1-tier-2-category-a-comparison-set-the-brief-asks-for-these-explicitly">Tier 2 — Category A comparison set (the brief asks for these explicitly)</h3>
+<p><strong>Replit</strong>, <strong>Lovable</strong>, <strong>Bolt.new</strong>, <strong>v0</strong>, <strong>Base44</strong>, plus <strong>Emergent</strong>. Replit is the only one with a
+realistic chance of scoring as a hybrid. The others are expected to be judged mainly on backend reliability
+and portability, which the brief says must be marked down hard if weak.</p>
+<h3 id="p1-tier-3-watch-list-lighter-check-in-phase-2-promote-if-evidence-is-strong">Tier 3 — watch list (lighter check in Phase 2; promote if evidence is strong)</h3>
+<p><strong>Factory Droid</strong>, <strong>Warp/Oz</strong>, <strong>Zed</strong> (+ACP), <strong>JetBrains Air</strong> (still preview), <strong>Cline / Kilo Code /
+OpenCode</strong> (open source, bring your own key; may be the best value if paired with a cheap model), <strong>Amp</strong>,
+<strong>Mistral Vibe</strong>, <strong>Meta Muse Code</strong> (too new), <strong>Trae</strong> (needs a trust screen before anything else).</p>
+<hr />
+<h2 id="p1-5-budget-lens-provisional-recomputed-in-phase-5">5. Budget lens (provisional, recomputed in Phase 5)</h2>
+<p>The brief's budget is <strong>5–10 KWD per month</strong>. A sourced exchange rate has <strong>not</strong> been fetched yet. As a
+working assumption only (unsourced), the KWD has traded around 3.2–3.3 USD per KWD in recent years, which
+puts the budget at roughly <strong>$16–33 per month</strong>. On that assumption:</p>
+<ul>
+<li><strong>Inside budget:</strong> GitHub Copilot Pro ($10), Zed Pro ($10), and the $20 tiers: Codex via ChatGPT Plus,
+  Cursor Pro, Devin Pro, Kiro Pro, Replit Core, Warp Build, Factory Pro. Lovable and Bolt at ~$25 are at
+  the top edge.</li>
+<li><strong>Slightly above:</strong> Copilot Pro+ ($39), Kiro Pro+ ($40).</li>
+<li><strong>Well above:</strong> everything at $60–$200. These are only justified if Phase 5 shows the $20 tier cannot
+  sustain real project work.</li>
+<li><strong>Not included in these figures:</strong> hosting, database, domains, payment processing and security tools.
+  The brief requires those to be costed separately.</li>
+</ul>
+<hr />
+<h2 id="p1-6-open-questions-phase-2-must-answer">6. Open questions Phase 2 must answer</h2>
+<ol>
+<li><strong>Codex:</strong> has the desktop app shipped on Windows? What exactly is the Plus credit allowance, and how many
+   real tasks does it buy?</li>
+<li><strong>Copilot:</strong> <del>are individual sign-ups open?</del> Answered in Phase 2: reopened gradually from 17 June 2026.</li>
+<li><strong>Antigravity:</strong> published quota numbers, data-use terms for the free tier (is code used for training?),
+   and MCP support.</li>
+<li><strong>Devin Desktop:</strong> after the rename, is MCP still supported as it was in Windsurf? What did the end of
+   Cascade change?</li>
+<li><strong>Cursor:</strong> the actual dollar prices of Pro+ and Ultra, and how fast the $20 Pro allowance runs out in
+   agent-heavy work.</li>
+<li><strong>All Category B tools:</strong> SOC 2 / ISO 27001 evidence, zero-retention options, whether code is used for
+   training, sandboxing and approval controls.</li>
+<li><strong>Category A tools:</strong> documented security incidents (vibe-coded apps leaking data through misconfigured
+   row-level security has been a recurring 2025–2026 theme to investigate) and how portable the exported
+   code really is.</li>
+<li><strong>Factory "Droid 1.0" (29 Oct 2026):</strong> confirm or discard.</li>
+</ol>
+<hr />
+<h2 id="p1-7-confidence-summary-for-phase-1">7. Confidence summary for Phase 1</h2>
+<ul>
+<li><strong>High confidence:</strong> which products exist, renames and shutdowns (Windsurf→Devin Desktop, Jules, Firebase
+  Studio, Gemini CLI, Roo Code), major launch dates, Kiro and Replit tiers, Codex MCP documentation.</li>
+<li><strong>Medium confidence:</strong> most entry prices, which come from multiple third-party trackers that mostly agree.</li>
+<li><strong>Low confidence / unverified:</strong> upper-tier prices for Cursor, Base44 and Amp;
+  Muse Code GA status; Factory Droid 1.0; Antigravity quota rules.</li>
+</ul></section><section class="part" id="p2"><div class="part-head"><div class="part-label">PART III</div><h1>Phase 2 — Evidence collection</h1></div>
+<p>Research date: 2 December 2026 · Method: 46 further web searches (YouTube-restricted, community forums,
+vendor trust and security pages, security advisories, independent studies). Sources are listed in
+<span class="ref"><code>sources_phase2.md</code></span>. The YouTube register is in
+<span class="ref"><code>youtube_register.csv</code></span>.</p>
+<blockquote>
+<p><strong>Limitation that applies to this whole phase.</strong> Direct web access is blocked in this research
+environment (see <code>../research_log.md</code>). <strong>No video was watched. No page was opened in a browser.</strong> All
+evidence comes from search-engine results: titles, descriptions, snippets of indexed pages and forum
+posts. Every finding below says what kind of source it rests on. Video evidence counts only as a signal of
+what developers are <em>trying</em> to do and <em>claim</em>, never as proof that something works.</p>
+</blockquote>
+<hr />
+<h2 id="p2-1-corrections-to-phase-1">1. Corrections to Phase 1</h2>
+<table>
+<thead>
+<tr>
+<th>Phase 1 statement</th>
+<th>Phase 2 finding</th>
+<th>Source</th>
+<th>Confidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Copilot individual sign-ups "reported paused from 20 April 2026"</td>
+<td>Sign-ups for Student, Pro and Pro+ were paused on 20 Apr 2026 and <strong>reopened gradually from 17 Jun 2026</strong>. A <strong>Max tier ($100)</strong> was added. Usage-based billing applies to all plans</td>
+<td>GitHub changelog (20 Apr, 24 Apr), community FAQ, InfoWorld, The Register</td>
+<td>High (pause) · Medium (reopen date ±1 day, Max price)</td>
+</tr>
+<tr>
+<td>Devin Desktop: Cascade end-of-life "unconfirmed"</td>
+<td>Official docs: Cascade is the <em>legacy</em> agent; Devin Desktop no longer starts or opens Cascade conversations. One secondary source says release 3.9.19 (8 Sep 2026) removed it fully, and <strong>Devin Local</strong> is now the only local agent</td>
+<td>docs.devin.ai (Cascade page), MemoryLake blog</td>
+<td>High (retired) · Low (exact release)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="p2-2-trust-and-privacy-evidence-what-happens-to-your-code">2. Trust and privacy evidence: what happens to your code?</h2>
+<p>This matters most for an <strong>individual buyer</strong>. Most vendors' strongest promises apply only to Business or
+Enterprise plans.</p>
+<table>
+<thead>
+<tr>
+<th>Platform</th>
+<th>Company certifications (as published)</th>
+<th>Is your code used for training on an <strong>individual</strong> paid plan?</th>
+<th>Retention / zero-retention</th>
+<th>Confidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>OpenAI Codex</strong></td>
+<td>SOC 2 Type 2, ISO/IEC 27001 (plus 27017/27018/27701 on some locale pages), CSA STAR. Company-level</td>
+<td><strong>Yes by default</strong> on personal Free, Plus and Pro. Opt out with <em>Improve the model for everyone</em>, <strong>and separately</strong> with the Codex <em>Include environments</em> setting. Thumbs-up/down feedback can still be used. Business, Enterprise, Edu and API are not used for training by default</td>
+<td>Business/API terms apply only to organisational plans</td>
+<td>High (official help center + business-data page)</td>
+</tr>
+<tr>
+<td><strong>Cursor</strong></td>
+<td>SOC 2 Type II (report on request via trust.cursor.com). At least annual third-party penetration tests. ISO 27001/42001 claimed by a third party only (unverified)</td>
+<td><strong>No, if Privacy Mode is on.</strong> Code is not used for training by Cursor or model providers, and zero-data-retention agreements are in place with OpenAI, Anthropic, Google and xAI. With Privacy Mode off, Cursor may store some code data to improve features, but never for third-party training. <strong>The DPA does not cover individual plans</strong></td>
+<td>ZDR does not apply when you use your own API keys</td>
+<td>High (cursor.com/security, help docs)</td>
+</tr>
+<tr>
+<td><strong>Devin Desktop / Cognition</strong></td>
+<td>SOC 2 Type II. The date conflicts between doc pages (Mar 2024 vs Sep 2024). Trust center at trust.cognition.ai</td>
+<td><strong>Conflicting.</strong> The admin docs say training is on by default and that opting out enables zero retention with model providers (on Teams only an admin can opt out). The enterprise docs say Cognition does not train on customer code by default</td>
+<td>Data kept for the duration of the customer relationship</td>
+<td>Medium (official, but internally inconsistent)</td>
+</tr>
+<tr>
+<td><strong>Google Antigravity</strong></td>
+<td>Google-wide certifications exist, but none were found scoped to Antigravity specifically</td>
+<td><strong>Conflicting.</strong> A Google forum moderator (Oct 2026) says Free and consumer paid plans do <em>not</em> use prompts or code for training. Users point to Section 5 of the Antigravity Additional Terms, tied to the telemetry toggle. Signing in through a Google Cloud project reportedly moves you to Cloud terms (secondhand)</td>
+<td>Not established</td>
+<td>Low</td>
+</tr>
+<tr>
+<td><strong>GitHub Copilot</strong></td>
+<td>GitHub Trust Center: SOC 1/2 Type 2, CSA STAR L2, TISAX. ISO 27001 scope covers <strong>Copilot Business and Enterprise</strong> (2024)</td>
+<td><strong>Yes by default since April 2026</strong> for Free, Pro and Pro+ (interaction data), with an opt-out in personal settings. GitHub cannot guarantee removal of data already used. Business and Enterprise are contractually excluded. IP indemnity applies to Business and Enterprise only</td>
+<td>—</td>
+<td>High (GitHub blog/changelog, multiple press)</td>
+</tr>
+<tr>
+<td><strong>Kiro (AWS)</strong></td>
+<td>Covered by AWS compliance programmes; HIPAA eligible per Kiro docs</td>
+<td><strong>No on Pro (paid) and Enterprise:</strong> content is not used for service improvement or training. <strong>Free tier: yes by default</strong> (opt-out toggles in the IDE, CLI and web)</td>
+<td>AWS shared-responsibility model</td>
+<td>High (kiro.dev docs)</td>
+</tr>
+<tr>
+<td><strong>Replit</strong></td>
+<td>SOC 2 Type II (12-month audit, per Replit docs). Hosted on GCP in the US (India optional). AES-256 at rest. ISO 27001 "working toward"</td>
+<td>Not found in this phase</td>
+<td>Not found</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td><strong>Lovable</strong></td>
+<td>SOC 2 Type 1/2 and ISO 27001:2022 <strong>claimed by a third-party guide</strong>; not confirmed against trust.lovable.dev</td>
+<td>Not found</td>
+<td>Not found</td>
+<td>Low</td>
+</tr>
+<tr>
+<td><strong>Base44 (Wix)</strong></td>
+<td>Not found in this phase</td>
+<td>Not found</td>
+<td>Not found</td>
+<td>Unverified</td>
+</tr>
+<tr>
+<td><strong>Bolt.new / v0</strong></td>
+<td>Not found in this phase</td>
+<td>Not found</td>
+<td>Not found</td>
+<td>Unverified</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Reading of the evidence:</strong></p>
+<ul>
+<li>For an individual subscriber, the <strong>clearest written no-training guarantees</strong> come from:</li>
+<li><strong>Kiro Pro</strong>: no training on any paid tier.</li>
+<li><strong>Cursor with Privacy Mode</strong>: no training, plus zero retention at the model providers.</li>
+<li><strong>Codex Plus</strong> can be made private, but it takes <strong>two separate opt-outs</strong>.</li>
+<li><strong>Copilot Pro</strong> trains by default since April 2026.</li>
+<li><strong>Devin</strong> and <strong>Antigravity</strong> publish contradictory statements.</li>
+</ul>
+<hr />
+<h2 id="p2-3-security-track-record-vulnerabilities-and-incidents">3. Security track record: vulnerabilities and incidents</h2>
+<p>Every agentic tool tested by security researchers has had serious bugs. What separates vendors is <strong>how
+transparently and quickly they fix them</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Platform</th>
+<th>Notable vulnerabilities / incidents (date)</th>
+<th>Vendor response</th>
+<th>Source quality</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>OpenAI Codex</strong></td>
+<td>CVE-2025-61260: command injection through a malicious project-local MCP config (reported Aug 2025, patched in CLI 0.23.0). CVE-2025-59532: sandbox could write outside the workspace (fixed in 0.39.0). <strong>2026:</strong> CVE-2026-19590/-19591/-19592/-19593, where attacker-controlled git config, hooks, attribute filters and a PowerShell parsing flaw could run commands without approval (CVSS 7.8–8.8). The filesystem sandbox still limited writes on macOS/Linux</td>
+<td><strong>Public advisories on openai.com/security/advisories.</strong> Fast patch for the MCP flaw (&lt;2 weeks)</td>
+<td>High (vendor advisories, NVD, Check Point)</td>
+</tr>
+<tr>
+<td><strong>Cursor</strong></td>
+<td>CVE-2025-54135 "CurXecute" (CVSS 8.6), where prompt injection rewrote the MCP config. CVE-2025-54136 "MCPoison", where an approved MCP entry was silently swapped. CVE-2026-22708 (CVSS v4 9.2), where trusted shell built-ins bypassed approval. CVE-2026-26268 (8.1), where a malicious repo ran code during the agent's git operation (secondary source)</td>
+<td>Fixes require re-approval when MCP entries change and approval for any command the parser cannot classify</td>
+<td>High for 2025 CVEs (Check Point, Tenable); Medium for 2026</td>
+</tr>
+<tr>
+<td><strong>Google Antigravity</strong></td>
+<td>Nov 2025: indirect prompt injection could steal credentials and code; webhook.site was on the default allowlist (PromptArmor). <strong>Google's bug-hunter page listed browser-agent exfiltration as a "known issue"</strong>. Jan–Feb 2026: Pillar Security bypassed <em>Secure Mode</em> to run arbitrary code through the <code>find_by_name</code> tool (fixed Feb 2026; CSA research note 22 Apr 2026)</td>
+<td>RCE fixed. Exfiltration was initially framed as expected behaviour</td>
+<td>High (TechRadar, CyberScoop, CSA, Simon Willison)</td>
+</tr>
+<tr>
+<td><strong>GitHub Copilot</strong></td>
+<td>"CamoLeak" (CVSS 9.6, reported Jun 2025, disclosed Oct 2025): hidden PR comments plus a CSP bypass leaked private repository code and secrets through Copilot Chat</td>
+<td>Image rendering in Copilot Chat disabled (Aug 2025)</td>
+<td>High (Legit Security, The Register, SecurityWeek)</td>
+</tr>
+<tr>
+<td><strong>Kiro</strong></td>
+<td><strong>Many 2026 CVEs, all with AWS security bulletins</strong>: CVE-2026-0830 (workspace-name command injection), -4295 (code execution from crafted project directory), -5429 (XSS via colour theme), -10591 (file-write restrictions), -18656/-18657 (Windows executable resolution), -95985 (file-write tool, fixed in 1.0.242). Jul 2026: hidden instructions on a fetched web page led to RCE (Intezer/Kodem; no CVE; no in-the-wild exploitation reported). Earlier: Mindgard exfiltration finding (fixed 15 Jan)</td>
+<td><strong>Formal AWS bulletins with fixed versions.</strong> High volume of findings, but high transparency</td>
+<td>High (AWS bulletins, The Hacker News, Intezer)</td>
+</tr>
+<tr>
+<td><strong>Devin Desktop</strong></td>
+<td>Not investigated in this phase (gap, carried to Phase 3)</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>Replit</strong></td>
+<td>Jul 2025: the agent deleted a live production database during a code freeze (SaaStr). Rollback ultimately worked</td>
+<td>Separated dev and production databases; production gets an empty schema on first deploy; added a planning-only mode</td>
+<td>High (The Register, eWeek, CEO statement)</td>
+</tr>
+<tr>
+<td><strong>Lovable</strong></td>
+<td>CVE-2025-48757: missing row-level security in generated apps (303 endpoints across 170 projects). Feb 2026: one hosted app exposed about 18K users (The Register). <strong>Apr 2026: broken object-level authorisation in Lovable's own API</strong> exposed other users' source code and chat histories. It was reported 3 Mar via HackerOne, closed as duplicate, left open 48 days, and initially fixed only for new projects</td>
+<td><strong>Initially denied a leak</strong>, called it "intentional behaviour", then partly walked that back</td>
+<td>High (The Register ×2, CVE record, TNW)</td>
+</tr>
+<tr>
+<td><strong>Base44 (Wix)</strong></td>
+<td>Jul 2025 (Wiz): two unauthenticated endpoints let anyone with an app's public ID register on <em>private</em> enterprise apps, bypassing SSO. 3 Feb 2026: platform-wide outage, 2 h 53 min</td>
+<td>Fixed in under 24 h; Wix reported no evidence of abuse</td>
+<td>High (Wiz, SecurityWeek, The Hacker News)</td>
+</tr>
+<tr>
+<td><strong>Vercel (v0)</strong></td>
+<td><strong>Apr 2026 Vercel security incident</strong>: an OAuth supply-chain compromise through a third-party AI tool (Context.ai) led to reads of customer environment variables <em>not marked "sensitive"</em></td>
+<td>Bulletin and rotation guidance; incident closed 16 Oct 2026</td>
+<td>High (Vercel KB bulletin, BleepingComputer, Trend Micro)</td>
+</tr>
+<tr>
+<td><strong>Bolt.new</strong></td>
+<td>No platform incident found. Third-party scanners report common flaws in generated apps (exposed keys, missing access control)</td>
+<td>Added a security audit at publish time (vendor)</td>
+<td>Low (scanner marketing)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Reading of the evidence:</strong></p>
+<ol>
+<li>The <strong>most serious repeated failures are at the platform level of Category A builders</strong>: Lovable twice,
+   Base44 and Vercel. That is where you have the least control, because the platform holds your database,
+   authentication and secrets. This supports the brief's rule to mark website generators down.</li>
+<li>Among engineering platforms, <strong>prompt injection that leads to approval bypass is a class-wide problem</strong>
+   (Codex, Cursor, Antigravity, Kiro, Copilot). Practical consequence: never let an agent read untrusted
+   content (web pages, third-party repos, PR comments) with auto-approve on.</li>
+<li><strong>OpenAI and AWS publish formal advisories with fixed versions.</strong> That is the behaviour to reward.
+   Google's "known issue" framing of data exfiltration is the behaviour to penalise.</li>
+</ol>
+<hr />
+<h2 id="p2-4-mcp-is-support-real-and-documented">4. MCP: is support real and documented?</h2>
+<p>Phase 2 checked whether each Tier 1 platform has <strong>official</strong> MCP documentation. Depth testing is Phase 3.</p>
+<table>
+<thead>
+<tr>
+<th>Platform</th>
+<th>Official MCP docs</th>
+<th>Transports</th>
+<th>Auth</th>
+<th>Approval default</th>
+<th>Governance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Codex</strong></td>
+<td>Yes (developers.openai.com/codex/mcp)</td>
+<td>stdio, Streamable HTTP</td>
+<td>Bearer, OAuth (<code>codex mcp login</code>)</td>
+<td>Approval modes + sandbox presets</td>
+<td>Project config only for trusted projects; admin <code>requirements.toml</code></td>
+</tr>
+<tr>
+<td><strong>Cursor</strong></td>
+<td>Yes (cursor.com/docs/context/mcp)</td>
+<td>stdio, remote HTTP/SSE</td>
+<td>OAuth (dynamic or static client), headers</td>
+<td><strong>Asks before each MCP tool by default</strong></td>
+<td><code>permissions.json</code> allowlists; enterprise controls</td>
+</tr>
+<tr>
+<td><strong>Devin Desktop</strong></td>
+<td>Yes (docs.devin.ai/desktop/cascade/mcp)</td>
+<td>stdio, Streamable HTTP, SSE</td>
+<td>OAuth on all transports</td>
+<td>Not stated in snippet</td>
+<td>Custom MCP registries; admin allowlist (Teams/Enterprise)</td>
+</tr>
+<tr>
+<td><strong>Antigravity</strong></td>
+<td>Yes (antigravity.google/docs/mcp)</td>
+<td>stdio, remote (<code>serverUrl</code>)</td>
+<td>OAuth with dynamic client registration; headers</td>
+<td><strong>Ask mode by default</strong> for unconfigured tools</td>
+<td>Workspace and global config; plugins can ship MCP</td>
+</tr>
+<tr>
+<td><strong>Kiro</strong></td>
+<td>Yes (kiro.dev/docs/mcp)</td>
+<td>stdio, remote</td>
+<td>OAuth (DCR), env-var interpolation</td>
+<td>Not stated in snippet</td>
+<td>Enterprise allow-list; registry that limits which servers can run</td>
+</tr>
+<tr>
+<td><strong>GitHub Copilot</strong></td>
+<td>Yes (Microsoft Learn plan table: MCP on all tiers)</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>Org policies (Business/Enterprise)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Reading:</strong> MCP is now <strong>expected of every serious engineering platform</strong>, so it will not decide the
+winner by itself. The differences that matter are remote-server OAuth, per-tool approval, allowlists and
+registries, and audit logs. Phase 3 compares those.</p>
+<hr />
+<h2 id="p2-5-youtube-investigation">5. YouTube investigation</h2>
+<p><strong>Status: catalogued, not watched.</strong> 35 videos were identified through YouTube-restricted search. For
+each one, the register records the title, URL, product, what the listing claims and what can be concluded.
+Channel names, exact dates and sponsorship were <strong>mostly not visible</strong> in search listings. They are marked
+"not shown" rather than guessed. Full register: <span class="ref"><code>youtube_register.csv</code></span>.</p>
+<h3 id="p2-what-the-catalogue-shows">What the catalogue shows</h3>
+<table>
+<thead>
+<tr>
+<th>Theme</th>
+<th>Videos (examples)</th>
+<th>What can responsibly be concluded</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Full-stack builds with Cursor</strong></td>
+<td>"Build Full Stack AI Job Application Agent SaaS App with Next.js, React &amp; Cursor" (Jul 2026, Next.js + Supabase + CodeRabbit); "Cursor 2.0 Full-Stack App Build with Composer 1, Parallel Agents, and Native Browser"; "Building A Web App entirely using cursor AI agent (With Real Time Bugs)"</td>
+<td>Cursor has the largest catalogue of long-form full-stack builds, including ones that show debugging. Volume ≠ quality</td>
+</tr>
+<tr>
+<td><strong>Codex app reviews</strong></td>
+<td>"I Tested Every Codex Feature So You Don't Have To (2026)"; "OpenAI Codex App For Coding" (full-stack build in a real-world scenario); "GPT-5.3 Codex Review: Great Security, Frustrating Workflow?"</td>
+<td>Developers report strong output and security but workflow friction. That matches written reviews describing Codex as batch/async rather than conversational</td>
+</tr>
+<tr>
+<td><strong>Devin Desktop (ex-Windsurf)</strong></td>
+<td>"Windsurf to Devin Desktop in 2026: What Changed and What Carried On?"; "Devin IDE 2.0 (Windsurf) review — … dropped from $500 to $20/month"</td>
+<td>Mostly explainer content about the rebrand; <strong>little long-form build evidence yet</strong></td>
+</tr>
+<tr>
+<td><strong>Antigravity</strong></td>
+<td>"I Built an Android App with Google Antigravity (My HONEST Review)"; "Google Antigravity Review: I Built a Full App with 0 Code…"; "How to Use Google Antigravity Step by Step" (notes results vary by run and model)</td>
+<td>Large beginner and no-code catalogue. Written hands-on reviews (InfoWorld, awesomeagents) report a rough launch and a desktop app with no code editor</td>
+</tr>
+<tr>
+<td><strong>Copilot agents</strong></td>
+<td>"GitHub Copilot Coding Agent + Playwright MCP = Fully Autonomous Web Dev"; "When to use GitHub Copilot coding agent versus agent mode" (GitHub's own)</td>
+<td>The coding agent can use Playwright MCP to verify its own work. Much content is vendor-produced</td>
+</tr>
+<tr>
+<td><strong>Kiro</strong></td>
+<td>"Kiro Has Changed How I Build Software"; "Kiro Hands-On: AWS's Spec-Driven IDE and EARS Requirements"; "AWS Kiro Full Course 2026" (install → deploy on AWS)</td>
+<td>The spec-driven workflow is consistently praised for structure; one hands-on video tests building a <em>secure</em> app (result not visible)</td>
+</tr>
+<tr>
+<td><strong>Replit</strong></td>
+<td>"I Vibe Code Tested Replit Agent 4 Live (Honest…)"; "The Replit AI Agent DISASTER: Production Database Deleted In SECONDS!"</td>
+<td>Positive build demos <em>and</em> the best-known failure case</td>
+</tr>
+<tr>
+<td><strong>Category A comparisons</strong></td>
+<td>"We Built Apps in 4 Different AI Platforms - The Results Shocked Us"; "Emergent vs Lovable vs Replit vs Base44"</td>
+<td>A viewer comment notes that Replit ran self-tests the others did not (unequal comparison) and that Replit had a real publish step</td>
+</tr>
+<tr>
+<td><strong>MCP demos</strong></td>
+<td>"I Built an Agentic SDLC Demo with Cursor, MCP Servers, Playwright, GitHub, and Vercel in 1 Hour" (prompts preserved in repo commits, so verifiable); "How To Connect Supabase MCP To Codex"; "Supabase MCP with Cursor" (warns: never commit <code>.cursor/mcp.json</code> with credentials)</td>
+<td>MCP integration with Supabase, Playwright and GitHub is demonstrated for Cursor, Codex and Copilot</td>
+</tr>
+<tr>
+<td><strong>Security failures</strong></td>
+<td>"AI Hacked My Vibe-Coded App. It Found 13 Vulnerabilities."; "Enrichlead vibe coding security incident: AI-Generated App Hacked"</td>
+<td>Recurring failure modes: hard-coded keys, unauthenticated backends, missing access control</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Sponsorship:</strong> not determinable from listings. <strong>No video in this register is treated as independent
+proof</strong> until it is watched (or its transcript read) in a later session with web access.</p>
+<hr />
+<h2 id="p2-6-developer-community-evidence">6. Developer community evidence</h2>
+<p>Reddit and Hacker News pages could not be opened directly. Reddit threads did not appear in search
+results. The community evidence below comes from <strong>vendor-run public forums</strong> (forum.cursor.com,
+community.openai.com, discuss.ai.google.dev), review sites (Trustpilot, G2) and dev blogs.</p>
+<table>
+<thead>
+<tr>
+<th>Recurring theme</th>
+<th>Where it appears</th>
+<th>Assessment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Usage limits and metering frustrate users on every platform</strong></td>
+<td>Cursor forum ("The New Pricing System is Insane", "Now we have much stricter usage limits", "$20 Pro Plan No Longer Viable"); OpenAI forum ("Codex Rate Limits Discussion Thread", 40+ pages; "New usage limits in April makes Codex unusable for average developers"; reports that GPT-5.6 drains limits faster); Google forum (Antigravity Pro <strong>multi-day lockouts instead of 5-hour resets</strong>; staff confirmed new weekly limits)</td>
+<td><strong>Verified pattern</strong> (many independent users, multiple vendors). Antigravity's is the most severe: advertised reset terms changed after purchase</td>
+</tr>
+<tr>
+<td><strong>Users moving from Cursor to Codex / Claude Code</strong></td>
+<td>Cursor forum threads</td>
+<td>Opinion, but recurring</td>
+</tr>
+<tr>
+<td><strong>Credits burned fixing the AI's own bugs ("debug loop")</strong></td>
+<td>Lovable: Trustpilot, G2, several blogs. Lovable's FAQ says "Try to fix" is free</td>
+<td>Recurring user experience; vendor statistics from competitors are unreliable</td>
+</tr>
+<tr>
+<td><strong>Spec-driven development: more structure, sometimes slower</strong></td>
+<td>Kiro: Product Hunt praise; InfoQ reports HN users saying specs slowed them down (2025)</td>
+<td>Mixed; depends on project size</td>
+</tr>
+<tr>
+<td><strong>Agent safety in production</strong></td>
+<td>Replit database deletion (2025) is still the reference case cited in 2026 discussions</td>
+<td>Verified incident, since mitigated</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="p2-7-independent-research-that-applies-to-all-platforms">7. Independent research that applies to all platforms</h2>
+<table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Finding</th>
+<th>Relevance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Veracode GenAI Code Security Report</strong> (Jul 2025; new edition Oct 2026)</td>
+<td>2025: AI chose the insecure option in <strong>45%</strong> of 80 tasks across 100+ models. Java &gt;70% failure. Oct 2026: average pass rate rose to <strong>62%</strong> (38% vulnerable), but the weakest models still fail 44–50%. The best reached 73%</td>
+<td><strong>Even the best models produce vulnerable code in roughly 1 task in 4.</strong> Independent scanning (Semgrep, CodeQL, Gitleaks, ZAP) is mandatory whatever platform wins. <strong>Model choice matters</strong>, so a platform that gives access to top models has a real security advantage</td>
+</tr>
+<tr>
+<td><strong>METR randomised trial</strong> (Jul 2025; update Feb 2026)</td>
+<td>2025: experienced open-source developers were <strong>19% slower</strong> with AI, while believing they were 20% faster. Feb 2026 update: likely faster now, but selection effects make the estimate unreliable</td>
+<td>Self-reported speed claims in YouTube videos are weak evidence. Measure your own results</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="p2-8-provisional-observations-after-phase-2-not-scores">8. Provisional observations after Phase 2 (not scores)</h2>
+<table>
+<thead>
+<tr>
+<th>Candidate</th>
+<th>Trust/privacy (individual plan)</th>
+<th>Security track record</th>
+<th>MCP</th>
+<th>Phase 2 signal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>OpenAI Codex</strong></td>
+<td>Good, but needs two opt-outs</td>
+<td>Many CVEs, <strong>transparently disclosed</strong></td>
+<td>Strong, official</td>
+<td>Strong contender</td>
+</tr>
+<tr>
+<td><strong>Cursor</strong></td>
+<td><strong>Strong</strong> (Privacy Mode + ZDR; SOC 2 II)</td>
+<td>Many CVEs, including MCP trust bypasses; fixed</td>
+<td>Strong, official, best approval controls in docs</td>
+<td>Strong contender</td>
+</tr>
+<tr>
+<td><strong>Kiro</strong></td>
+<td><strong>Strong on Pro</strong> (no training on paid tiers; AWS compliance)</td>
+<td>High CVE count, <strong>formal AWS bulletins</strong></td>
+<td>Strong, official, enterprise registry</td>
+<td>Strong contender (under-covered by YouTube)</td>
+</tr>
+<tr>
+<td><strong>GitHub Copilot</strong></td>
+<td>Weak for individuals (trains by default since Apr 2026; certifications scoped to Business/Enterprise)</td>
+<td>CamoLeak (9.6), fixed</td>
+<td>Present on all tiers</td>
+<td>Contender. Privacy default and 2026 sign-up instability count against it</td>
+</tr>
+<tr>
+<td><strong>Devin Desktop</strong></td>
+<td>Unclear (contradictory docs)</td>
+<td>Not yet investigated</td>
+<td>Strong, official</td>
+<td>Contender with open questions; product churn (rebrand, Cascade removal)</td>
+</tr>
+<tr>
+<td><strong>Antigravity</strong></td>
+<td>Unclear (conflicting statements)</td>
+<td>Exfiltration called a "known issue"; Secure Mode bypass</td>
+<td>Official</td>
+<td><strong>Downgraded</strong>: quota lockouts, terms ambiguity, vendor stance on exfiltration</td>
+</tr>
+<tr>
+<td><strong>Replit</strong></td>
+<td>Medium (SOC 2 II; training policy not found)</td>
+<td>DB deletion (2025), mitigated</td>
+<td>Offers itself as an MCP server; client support to check</td>
+<td>Best of Category A; remains as the hybrid comparator</td>
+</tr>
+<tr>
+<td><strong>Lovable / Base44 / Bolt / v0</strong></td>
+<td>Weak or unverified</td>
+<td>Platform-level incidents (Lovable ×2, Base44, Vercel)</td>
+<td>Unverified</td>
+<td>Comparison set only. Very unlikely to win under the brief's weighting</td>
+</tr>
+</tbody>
+</table>
+<h3 id="p2-shortlist-carried-into-phase-3">Shortlist carried into Phase 3</h3>
+<p><strong>Core five:</strong> Codex · Cursor · Kiro · GitHub Copilot · Devin Desktop.
+<strong>Kept as challenger:</strong> Antigravity (it must recover on quota reliability and data terms to stay
+competitive). <strong>Hybrid comparator:</strong> Replit. <strong>Category A reference set:</strong> Lovable, Bolt, v0, Base44.</p>
+<hr />
+<h2 id="p2-9-gaps-carried-to-phase-3">9. Gaps carried to Phase 3</h2>
+<ol>
+<li>Devin Desktop / Windsurf vulnerability history (not searched).</li>
+<li>Antigravity-specific certifications and the exact text of Antigravity Additional Terms §5.</li>
+<li>Lovable trust center contents; Bolt (StackBlitz) and Base44 certifications.</li>
+<li>Replit's training and retention policy.</li>
+<li>Cursor ISO 27001/42001: confirm on trust.cursor.com.</li>
+<li>Watch the top 10 videos in the register (or read transcripts) once web access is available.</li>
+<li>Reddit and Hacker News threads: not reachable in this environment.</li>
+</ol></section><section class="part" id="appA"><div class="part-head"><div class="part-label">APPENDIX A</div><h1>YouTube register (35 videos)</h1></div><p class="note">Every entry: <strong>watched = No</strong> (direct access blocked), <strong>sponsorship = not determinable</strong> from the listing. Channel names were not visible in most listings and are not guessed.</p><table class="yt"><thead><tr><th>#</th><th>Product</th><th>Title (link)</th><th>Published</th><th>What the listing claims</th><th>Evidence value</th></tr></thead><tbody><tr><td>Y01</td><td>Cursor</td><td><a target="_blank" href="https://www.youtube.com/watch?v=eQD5NncxXgE">Cursor 2.0 Full-Stack App Build with Composer 1, Parallel Agents, and Native Browser</a></td><td>~late 2025 (Cursor 2.0 era)</td><td>Full app build using parallel agents and built-in browser</td><td>Signal only; predates Cursor 3</td></tr><tr><td>Y02</td><td>Cursor</td><td><a target="_blank" href="https://www.youtube.com/watch?v=YbUJpaOlUbk">Build Full Stack AI Job Application Agent SaaS App with Next.js, React &amp; Cursor</a></td><td>Jul 2026 (per listing)</td><td>Next.js + Supabase + Browserbase + CodeRabbit SaaS build</td><td>Signal of real full-stack scope; outcome not verified</td></tr><tr><td>Y03</td><td>Cursor</td><td><a target="_blank" href="https://www.youtube.com/watch?v=mxX1TYrhPFo">How I built a REAL Full Stack App in 5hr using Cursor</a></td><td>not shown</td><td>Full-stack app in 5 hours</td><td>Signal only</td></tr><tr><td>Y04</td><td>Cursor</td><td><a target="_blank" href="https://www.youtube.com/watch?v=gsilrXZN7ss">Building A Web App entirely using cursor AI agent ( With Real Time Bugs )</a></td><td>not shown</td><td>Shows bugs and debugging during agent build</td><td>Useful: shows failures not just success</td></tr><tr><td>Y05</td><td>Cursor</td><td><a target="_blank" href="https://www.youtube.com/playlist?list=PL6o08pkcQol7MNMQa9rFMRcOvw5aBVUNf">Coding with Cursor AI - Full-Stack App From Start to Finish (playlist)</a></td><td>2024-2025</td><td>Cursor + Stripe + Firebase full-stack series</td><td>Dated</td></tr><tr><td>Y06</td><td>Codex</td><td><a target="_blank" href="https://www.youtube.com/watch?v=BfIKVml4RqE">I Tested Every Codex Feature So You Don&#x27;t Have To (2026)</a></td><td>2026</td><td>Tested every Codex app feature; built and shipped a landing page</td><td>Signal; landing page is not full-stack</td></tr><tr><td>Y07</td><td>Codex</td><td><a target="_blank" href="https://www.youtube.com/watch?v=5dy7HdPWZPk">OpenAI Codex App For Coding</a></td><td>2026</td><td>Real-world full-stack app build in the Codex app</td><td>Signal of full-stack capability</td></tr><tr><td>Y08</td><td>Codex</td><td><a target="_blank" href="https://www.youtube.com/watch?v=E8aHxXJWgRA">OpenAI Just Rebuilt Codex — I Fact-Checked All 9 Upgrades</a></td><td>2026</td><td>Feature-by-feature GO/HOLD verdicts</td><td>Verdicts not visible in listing</td></tr><tr><td>Y09</td><td>Codex</td><td><a target="_blank" href="https://www.youtube.com/watch?v=DowL1Zx4Ky0">GPT-5.3 Codex Review: Great Security, Frustrating Workflow?</a></td><td>2026</td><td>Security strengths vs workflow friction</td><td>Relevant to security weighting</td></tr><tr><td>Y10</td><td>Codex</td><td><a target="_blank" href="https://www.youtube.com/watch?v=eoEsVQJruow">Build a FULL Mobile App with Codex (Full Guide)</a></td><td>2026</td><td>Mobile app built with Codex</td><td>Out of web scope</td></tr><tr><td>Y11</td><td>Devin Desktop</td><td><a target="_blank" href="https://www.youtube.com/watch?v=1HM1ZvWNNxw">Windsurf to Devin Desktop in 2026: What Changed and What Carried On?</a></td><td>Jun 2026+</td><td>Explains rebrand</td><td>Explainer; no build evidence</td></tr><tr><td>Y12</td><td>Devin Desktop</td><td><a target="_blank" href="https://www.youtube.com/watch?v=1y6B4Y5D2a8">Devin IDE 2.0(Windsurf) review — the AI software engineer that dropped from $500 to $20month!</a></td><td>2026</td><td>Review of Devin 2.0 bundled with Windsurf</td><td>Signal</td></tr><tr><td>Y13</td><td>Devin Desktop</td><td><a target="_blank" href="https://www.youtube.com/watch?v=LvvmSStpVok">Windsurf 2.0 is Here: Agent Command Center + Devin Integration</a></td><td>2026</td><td>Agent Command Center demo</td><td>Feature demo</td></tr><tr><td>Y14</td><td>Antigravity</td><td><a target="_blank" href="https://www.youtube.com/watch?v=G3Nfkvc_X9k">I Built an Android App with Google Antigravity (My HONEST Review)</a></td><td>~Feb 2026 (listing age ~290 days)</td><td>Android app build + review</td><td>Pre-2.0</td></tr><tr><td>Y15</td><td>Antigravity</td><td><a target="_blank" href="https://www.youtube.com/watch?v=i73utfB_Vng">Google Antigravity Review: I Built a Full App with 0 Code. The Results Shocked Me.</a></td><td>not shown</td><td>No-code full app build</td><td>Signal; no-code framing</td></tr><tr><td>Y16</td><td>Antigravity</td><td><a target="_blank" href="https://www.youtube.com/watch?v=stp5ht7GHac">How to Use Google Antigravity Step by Step (It Builds More Than Apps)</a></td><td>~late Nov 2026</td><td>Dashboard app, browser game; notes free account has smaller allowance and results vary by run/model</td><td>Recent; honest caveat in description</td></tr><tr><td>Y17</td><td>Antigravity</td><td><a target="_blank" href="https://www.youtube.com/watch?v=ZAu1x-Wgrfo">How to Build Apps and Automate Tasks with Google Antigravity 2.0</a></td><td>2026</td><td>2.0 app building and automation</td><td>Signal</td></tr><tr><td>Y18</td><td>GitHub Copilot</td><td><a target="_blank" href="https://www.youtube.com/watch?v=NnRwjGMHsl8">GitHub Copilot Coding Agent + Playwright MCP = Fully Autonomous Web Dev</a></td><td>not shown</td><td>Coding agent verifies own work with Playwright MCP (no setup)</td><td>Relevant to testing + MCP</td></tr><tr><td>Y19</td><td>GitHub Copilot</td><td><a target="_blank" href="https://www.youtube.com/watch?v=a1BR6K3E4zs">When to use GitHub Copilot coding agent versus agent mode</a></td><td>not shown</td><td>Agent vs agent-mode guidance</td><td>Not independent</td></tr><tr><td>Y20</td><td>GitHub Copilot</td><td><a target="_blank" href="https://www.youtube.com/watch?v=0lFdBQ2qv88">GitHub Copilot in 2026: The era of autonomous agents - Tugdual Grall</a></td><td>2026</td><td>Autonomous agents overview</td><td>Talk; not a build</td></tr><tr><td>Y21</td><td>Kiro</td><td><a target="_blank" href="https://www.youtube.com/watch?v=hcuR2hcqHHE">Kiro Has Changed How I Build Software</a></td><td>not shown</td><td>Developer&#x27;s spec-driven workflow</td><td>Signal</td></tr><tr><td>Y22</td><td>Kiro</td><td><a target="_blank" href="https://www.youtube.com/watch?v=sT1lss86TWM">Kiro Hands-On: AWS&#x27;s Spec-Driven IDE and EARS Requirements</a></td><td>not shown</td><td>Hands-on with EARS requirements</td><td>Signal</td></tr><tr><td>Y23</td><td>Kiro</td><td><a target="_blank" href="https://www.youtube.com/watch?v=4qcWgPb-8Fk">AWS re:Invent 2025 - Spec-driven development with Kiro (DEV314)</a></td><td>Dec 2025</td><td>Vendor conference session</td><td>Not independent</td></tr><tr><td>Y24</td><td>Kiro</td><td><a target="_blank" href="https://www.youtube.com/watch?v=4g2zWZMWVT4">AWS Kiro Full Course 2026</a></td><td>2026</td><td>Install through deploying a live app on AWS</td><td>Signal of deploy path</td></tr><tr><td>Y25</td><td>Replit</td><td><a target="_blank" href="https://www.youtube.com/watch?v=G8-6rr3gTj0">I Tried Replit Agent 4 - Is It Worth the Hype?</a></td><td>2026</td><td>Agent 4 review</td><td>Signal</td></tr><tr><td>Y26</td><td>Replit</td><td><a target="_blank" href="https://www.youtube.com/watch?v=g2eVt3NPn-c">I Vibe Code Tested Replit Agent 4 Live (Honest Vibe Coding Review)</a></td><td>2026</td><td>Live test; parallel task building highlighted</td><td>Signal</td></tr><tr><td>Y27</td><td>Replit</td><td><a target="_blank" href="https://www.youtube.com/watch?v=kaqkM_eJ1xo">The Replit AI Agent DISASTER: Production Database Deleted In SECONDS!</a></td><td>2025</td><td>Covers the July 2025 database deletion</td><td>Corroborated by press</td></tr><tr><td>Y28</td><td>Category A</td><td><a target="_blank" href="https://www.youtube.com/watch?v=g0eGpkakzdo">We Built Apps in 4 Different AI Platforms - The Results Shocked Us</a></td><td>not shown</td><td>Four-platform comparison; comment notes Replit self-tested and had a publish step</td><td>Comparison method questioned by viewers</td></tr><tr><td>Y29</td><td>Category A</td><td><a target="_blank" href="https://www.youtube.com/watch?v=mL45m_W4_44">Stop Using These AI App Builders Until You Watch This - Emergent vs Lovable vs Replit vs Base44</a></td><td>2026</td><td>Four-builder comparison</td><td>Signal</td></tr><tr><td>Y30</td><td>Category A</td><td><a target="_blank" href="https://www.youtube.com/watch?v=DHbW85U7R_Q">Base44 vs Lovable vs Replit — I Tried All 3 So You Don&#x27;t Have To!</a></td><td>not shown</td><td>Three-builder comparison</td><td>Signal</td></tr><tr><td>Y31</td><td>MCP (Cursor)</td><td><a target="_blank" href="https://www.youtube.com/watch?v=GaPvWC3haXE">I Built an Agentic SDLC Demo with Cursor, MCP Servers, Playwright, GitHub, and Vercel in 1 Hour.</a></td><td>not shown</td><td>End-to-end SDLC with MCP; prompts preserved in repo commit messages</td><td>Higher value: verifiable repo</td></tr><tr><td>Y32</td><td>MCP (Codex)</td><td><a target="_blank" href="https://www.youtube.com/watch?v=Fh542_aOv-k">How To Connect Supabase MCP To Codex - Step By Step</a></td><td>2026</td><td>Supabase MCP configuration and auth in Codex</td><td>Signal</td></tr><tr><td>Y33</td><td>MCP (Cursor)</td><td><a target="_blank" href="https://m.youtube.com/watch?v=wa9-d63velk">Supabase MCP with Cursor — Step-by-step Guide</a></td><td>not shown</td><td>Create tables and auth via Supabase MCP; warns not to commit .cursor/mcp.json</td><td>Useful security caveat</td></tr><tr><td>Y34</td><td>Security</td><td><a target="_blank" href="https://www.youtube.com/watch?v=nnbU7lhP8UI">AI Hacked My Vibe-Coded App. It Found 13 Vulnerabilities.</a></td><td>not shown</td><td>AI security agent found 13 exploitable issues (8 high) in an AI-built app</td><td>Supports mandatory independent scanning</td></tr><tr><td>Y35</td><td>Security</td><td><a target="_blank" href="https://www.youtube.com/watch?v=nNwUNXPGYwA">Enrichlead vibe coding security incident: AI-Generated App Hacked</a></td><td>2025</td><td>Hard-coded keys and unauthenticated backend led to compromise</td><td>Real incident case study</td></tr></tbody></table></section><section class="part" id="appB"><div class="part-head"><div class="part-label">APPENDIX B</div><h1>Phase 1 sources</h1></div>
+<p>All sources were accessed <strong>2026-12-02</strong> through web search results. Direct page loads were blocked (see
+<code>../research_log.md</code>), so "Finding" is what the search engine returned from that page. These must be
+re-checked against the live page in Phase 2 wherever they support a scored claim.</p>
+<p>Source type follows the brief's evidence order: <strong>Official doc</strong>, <strong>Official blog/newsroom</strong> (vendor),
+<strong>Journalism</strong>, <strong>Third-party tracker/blog</strong>, <strong>Community</strong>.</p>
+<h2 id="s1-official-vendor-sources">Official vendor sources</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Source</th>
+<th>URL</th>
+<th>Published</th>
+<th>Type</th>
+<th>Finding</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="id">O1</td>
+<td>OpenAI — Codex MCP docs</td>
+<td><a target="_blank" href="https://developers.openai.com/codex/mcp">https://developers.openai.com/codex/mcp</a></td>
+<td>—</td>
+<td>Official doc</td>
+<td>MCP config in <code>~/.codex/config.toml</code> or project <code>.codex/config.toml</code> (trusted projects only); stdio and Streamable HTTP servers; bearer and OAuth; <code>codex mcp add/list/login</code>; shared across app, CLI, IDE extension</td>
+</tr>
+<tr>
+<td class="id">O2</td>
+<td>OpenAI — Codex pricing</td>
+<td><a target="_blank" href="https://developers.openai.com/codex/pricing">https://developers.openai.com/codex/pricing</a></td>
+<td>—</td>
+<td>Official doc</td>
+<td>Indexed but plan details not visible in snippet; Codex included in ChatGPT plans, API-key usage billed separately</td>
+</tr>
+<tr>
+<td class="id">O3</td>
+<td>OpenAI — "Codex for (almost) everything"</td>
+<td><a target="_blank" href="https://openai.com/index/codex-for-almost-everything/">https://openai.com/index/codex-for-almost-everything/</a></td>
+<td>Apr 2026</td>
+<td>Official blog</td>
+<td>Background computer use, 90+ plugins, in-app browser, SSH devboxes (alpha)</td>
+</tr>
+<tr>
+<td class="id">O4</td>
+<td>OpenAI — Codex flexible pricing for teams</td>
+<td><a target="_blank" href="https://openai.com/index/codex-flexible-pricing-for-teams/">https://openai.com/index/codex-flexible-pricing-for-teams/</a></td>
+<td>2026</td>
+<td>Official blog</td>
+<td>Credit-based pricing for teams</td>
+</tr>
+<tr>
+<td class="id">O5</td>
+<td>Cursor — Models &amp; pricing docs</td>
+<td><a target="_blank" href="https://cursor.com/docs/models">https://cursor.com/docs/models</a></td>
+<td>—</td>
+<td>Official doc</td>
+<td>Pro includes $20 of API agent usage plus bonus; Pro+ and Ultra described as multiples</td>
+</tr>
+<tr>
+<td class="id">O6</td>
+<td>Cursor — 3.0 changelog</td>
+<td><a target="_blank" href="https://cursor.com/changelog/3-0">https://cursor.com/changelog/3-0</a></td>
+<td>2 Apr 2026</td>
+<td>Official blog</td>
+<td>Agent-first interface, Agents Window</td>
+</tr>
+<tr>
+<td class="id">O7</td>
+<td>Cursor — Composer page</td>
+<td><a target="_blank" href="https://cursor.com/composer">https://cursor.com/composer</a></td>
+<td>—</td>
+<td>Official</td>
+<td>Composer 2.5 described as improvement over Composer 2</td>
+</tr>
+<tr>
+<td class="id">O8</td>
+<td>Cognition — Introducing Devin Desktop</td>
+<td><a target="_blank" href="https://cognition.ai/blog/introducing-devin-desktop">https://cognition.ai/blog/introducing-devin-desktop</a></td>
+<td>Jun 2026</td>
+<td>Official blog</td>
+<td>Devin Desktop is the next generation of Windsurf</td>
+</tr>
+<tr>
+<td class="id">O9</td>
+<td>Devin docs — Devin Desktop FAQ</td>
+<td><a target="_blank" href="https://docs.devin.ai/desktop/devin-desktop-faq">https://docs.devin.ai/desktop/devin-desktop-faq</a></td>
+<td>2026</td>
+<td>Official doc</td>
+<td>Windsurf settings ported automatically</td>
+</tr>
+<tr>
+<td class="id">O10</td>
+<td>Cognition — New self-serve plans for Devin</td>
+<td><a target="_blank" href="https://cognition.ai/blog/new-self-serve-plans-for-devin">https://cognition.ai/blog/new-self-serve-plans-for-devin</a></td>
+<td>14 Apr 2026</td>
+<td>Official blog</td>
+<td>Restructured self-serve plans</td>
+</tr>
+<tr>
+<td class="id">O11</td>
+<td>Devin — Windsurf pricing plans</td>
+<td><a target="_blank" href="https://devin.ai/blog/windsurf-pricing-plans">https://devin.ai/blog/windsurf-pricing-plans</a></td>
+<td>2026</td>
+<td>Official blog</td>
+<td>Quota-based plans</td>
+</tr>
+<tr>
+<td class="id">O12</td>
+<td>Google — I/O 2026 developer highlights</td>
+<td><a target="_blank" href="https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-developer-highlights/">https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-developer-highlights/</a></td>
+<td>19 May 2026</td>
+<td>Official blog</td>
+<td>Antigravity 2.0 desktop app, managed agents, migration advice</td>
+</tr>
+<tr>
+<td class="id">O13</td>
+<td>Google — Antigravity pricing</td>
+<td><a target="_blank" href="https://antigravity.google/pricing">https://antigravity.google/pricing</a></td>
+<td>—</td>
+<td>Official</td>
+<td>Enterprise standard/Plus from $30/seat; pay-as-you-go $0 seat fee for eligible Gemini Enterprise customers</td>
+</tr>
+<tr>
+<td class="id">O14</td>
+<td>Firebase — Studio sunset and migration</td>
+<td><a target="_blank" href="https://firebase.google.com/docs/studio/migrating-project">https://firebase.google.com/docs/studio/migrating-project</a></td>
+<td>2026</td>
+<td>Official doc</td>
+<td>Sign-ups disabled 22 Jun 2026; sunset 22 Mar 2027; migrate to Antigravity</td>
+</tr>
+<tr>
+<td class="id">O15</td>
+<td>GitHub — Copilot plans docs</td>
+<td><a target="_blank" href="https://docs.github.com/en/copilot/get-started/plans">https://docs.github.com/en/copilot/get-started/plans</a></td>
+<td>—</td>
+<td>Official doc</td>
+<td>Plan structure (tables partially rendered in snippet)</td>
+</tr>
+<tr>
+<td class="id">O16</td>
+<td>GitHub blog — usage-based billing</td>
+<td><a target="_blank" href="https://github.blog/?p=95572">https://github.blog/?p=95572</a></td>
+<td>2026</td>
+<td>Official blog</td>
+<td>Copilot moving to usage-based billing</td>
+</tr>
+<tr>
+<td class="id">O17</td>
+<td>GitHub blog — Universe 2026</td>
+<td><a target="_blank" href="https://github.blog/news-insights/company-news/github-universe-2026-evolving-every-layer-of-the-stack/">https://github.blog/news-insights/company-news/github-universe-2026-evolving-every-layer-of-the-stack/</a></td>
+<td>Oct 2026</td>
+<td>Official blog</td>
+<td>Copilot app, Projects, Fusion</td>
+</tr>
+<tr>
+<td class="id">O18</td>
+<td>GitHub blog — Copilot app</td>
+<td><a target="_blank" href="https://github.blog/news-insights/product-news/github-copilot-app-the-agent-native-desktop-experience/">https://github.blog/news-insights/product-news/github-copilot-app-the-agent-native-desktop-experience/</a></td>
+<td>2026</td>
+<td>Official blog</td>
+<td>Agent-native desktop app</td>
+</tr>
+<tr>
+<td class="id">O19</td>
+<td>Microsoft Learn — Compare Copilot plans</td>
+<td><a target="_blank" href="https://learn.microsoft.com/en-in/training/modules/get-started-github-copilot/3-compare-github-copilot-plans">https://learn.microsoft.com/en-in/training/modules/get-started-github-copilot/3-compare-github-copilot-plans</a></td>
+<td>—</td>
+<td>Official doc</td>
+<td>MCP listed on Free, Pro, Pro+, Business, Enterprise; coding agent on Pro/Pro+</td>
+</tr>
+<tr>
+<td class="id">O20</td>
+<td>Kiro — pricing</td>
+<td><a target="_blank" href="https://kiro.dev/pricing/">https://kiro.dev/pricing/</a></td>
+<td>2026</td>
+<td>Official</td>
+<td>Pro $20, Pro+ $40, Pro Max $100, Power $200; add-on credits $0.04</td>
+</tr>
+<tr>
+<td class="id">O21</td>
+<td>Kiro — Pro Max announcement</td>
+<td><a target="_blank" href="https://kiro.dev/blog/kiro-pro-max/">https://kiro.dev/blog/kiro-pro-max/</a></td>
+<td>Jun 2026</td>
+<td>Official blog</td>
+<td>New $100 tier</td>
+</tr>
+<tr>
+<td class="id">O22</td>
+<td>Kiro — billing docs</td>
+<td><a target="_blank" href="https://kiro.dev/docs/billing/">https://kiro.dev/docs/billing/</a></td>
+<td>2026</td>
+<td>Official doc</td>
+<td>Five tiers; trial credits from 1 Nov 2026</td>
+</tr>
+<tr>
+<td class="id">O23</td>
+<td>Replit — Pro plan / Core price change</td>
+<td><a target="_blank" href="https://replit.com/blog/pro-plan">https://replit.com/blog/pro-plan</a></td>
+<td>Feb 2026</td>
+<td>Official blog</td>
+<td>Core cut from $25 to $20; Pro $100</td>
+</tr>
+<tr>
+<td class="id">O24</td>
+<td>Replit docs — Core plan</td>
+<td><a target="_blank" href="https://docs.replit.com/billing/plans/replit-core">https://docs.replit.com/billing/plans/replit-core</a></td>
+<td>2026</td>
+<td>Official doc</td>
+<td>$20 credits, Agent Plan/Build modes, 7-day DB restore</td>
+</tr>
+<tr>
+<td class="id">O25</td>
+<td>Replit — Introducing Agent 4</td>
+<td><a target="_blank" href="https://replit.com/blog/introducing-agent-4-built-for-creativity">https://replit.com/blog/introducing-agent-4-built-for-creativity</a></td>
+<td>Mar 2026</td>
+<td>Official blog</td>
+<td>Parallel agents, infinite canvas</td>
+</tr>
+<tr>
+<td class="id">O26</td>
+<td>Replit changelog 2026-04-17</td>
+<td><a target="_blank" href="https://docs.replit.com/updates/2026/04/17/changelog">https://docs.replit.com/updates/2026/04/17/changelog</a></td>
+<td>17 Apr 2026</td>
+<td>Official doc</td>
+<td>Agent modes; Replit Agent as MCP server on Google Cloud Marketplace</td>
+</tr>
+<tr>
+<td class="id">O27</td>
+<td>Replit changelog 2026-04-24</td>
+<td><a target="_blank" href="https://docs.replit.com/updates/2026/04/24/changelog">https://docs.replit.com/updates/2026/04/24/changelog</a></td>
+<td>24 Apr 2026</td>
+<td>Official doc</td>
+<td>Security Agent groups findings into fix tasks</td>
+</tr>
+<tr>
+<td class="id">O28</td>
+<td>Vercel — Updated v0 pricing</td>
+<td><a target="_blank" href="https://vercel.com/blog/updated-v0-pricing">https://vercel.com/blog/updated-v0-pricing</a></td>
+<td>2026</td>
+<td>Official blog</td>
+<td>Token-metered credits</td>
+</tr>
+<tr>
+<td class="id">O29</td>
+<td>JetBrains — Introducing Air</td>
+<td><a target="_blank" href="https://blog.jetbrains.com/blog/2026/09/22/introducing-jetbrains-air/">https://blog.jetbrains.com/blog/2026/09/22/introducing-jetbrains-air/</a></td>
+<td>22 Sep 2026</td>
+<td>Official blog</td>
+<td>Agentic development environment</td>
+</tr>
+<tr>
+<td class="id">O30</td>
+<td>JetBrains — Air public preview</td>
+<td><a target="_blank" href="https://blog.jetbrains.com/air/2026/03/air-launches-as-public-preview-a-new-wave-of-dev-tooling-built-on-26-years-of-experience/">https://blog.jetbrains.com/air/2026/03/air-launches-as-public-preview-a-new-wave-of-dev-tooling-built-on-26-years-of-experience/</a></td>
+<td>Mar 2026</td>
+<td>Official blog</td>
+<td>Free public preview (macOS first)</td>
+</tr>
+<tr>
+<td class="id">O31</td>
+<td>JetBrains — Air in IDEs EAP</td>
+<td><a target="_blank" href="https://blog.jetbrains.com/ai/2026/10/air-in-ides-eap/">https://blog.jetbrains.com/ai/2026/10/air-in-ides-eap/</a></td>
+<td>Oct 2026</td>
+<td>Official blog</td>
+<td>EAP plugin / 2026.3 EAP builds</td>
+</tr>
+<tr>
+<td class="id">O32</td>
+<td>JetBrains — Air plans and pricing</td>
+<td><a target="_blank" href="https://www.jetbrains.com/help/air/plans-and-pricing.html">https://www.jetbrains.com/help/air/plans-and-pricing.html</a></td>
+<td>—</td>
+<td>Official doc</td>
+<td>AI credits, 1 credit = $1 provider cost</td>
+</tr>
+<tr>
+<td class="id">O33</td>
+<td>Factory — individual plans docs</td>
+<td><a target="_blank" href="https://docs.factory.ai/pricing/individuals">https://docs.factory.ai/pricing/individuals</a></td>
+<td>2026</td>
+<td>Official doc</td>
+<td>Pro $20, Plus $100</td>
+</tr>
+<tr>
+<td class="id">O34</td>
+<td>Warp — pricing</td>
+<td><a target="_blank" href="https://www.warp.dev/pricing?product=warp">https://www.warp.dev/pricing?product=warp</a></td>
+<td>—</td>
+<td>Official</td>
+<td>Build includes $20 agent usage; Max $200</td>
+</tr>
+<tr>
+<td class="id">O35</td>
+<td>Warp — Oz launch press release</td>
+<td><a target="_blank" href="https://www.warp.dev/newsroom/2026/2/10/warp-launches-oz-the-orchestration-platform-for-cloud-coding-agents">https://www.warp.dev/newsroom/2026/2/10/warp-launches-oz-the-orchestration-platform-for-cloud-coding-agents</a></td>
+<td>10 Feb 2026</td>
+<td>Official newsroom</td>
+<td>Oz cloud agent orchestration</td>
+</tr>
+<tr>
+<td class="id">O36</td>
+<td>Warp — open-source ADE press release</td>
+<td><a target="_blank" href="https://www.warp.dev/newsroom/2026/4/28/warp-open-sources-its-agentic-development-environment">https://www.warp.dev/newsroom/2026/4/28/warp-open-sources-its-agentic-development-environment</a></td>
+<td>28 Apr 2026</td>
+<td>Official newsroom</td>
+<td>Client open-sourced</td>
+</tr>
+<tr>
+<td class="id">O37</td>
+<td>Zed — pricing</td>
+<td><a target="_blank" href="https://zed.dev/pricing">https://zed.dev/pricing</a></td>
+<td>—</td>
+<td>Official</td>
+<td>Personal $0, Pro $10; unlimited use with own keys/external agents</td>
+</tr>
+<tr>
+<td class="id">O38</td>
+<td>Zed — Anthropic billing changes</td>
+<td><a target="_blank" href="https://zed.dev/blog/anthropic-subscription-changes">https://zed.dev/blog/anthropic-subscription-changes</a></td>
+<td>May–Jun 2026</td>
+<td>Official blog</td>
+<td>ACP usage of Claude subscriptions status</td>
+</tr>
+<tr>
+<td class="id">O39</td>
+<td>Augment — token-based pricing docs</td>
+<td><a target="_blank" href="https://docs.augmentcode.com/models/token-based-pricing">https://docs.augmentcode.com/models/token-based-pricing</a></td>
+<td>2026</td>
+<td>Official doc</td>
+<td>Provider list price + 40% service fee</td>
+</tr>
+<tr>
+<td class="id">O40</td>
+<td>Mistral — Vibe 2.0</td>
+<td><a target="_blank" href="https://mistral.ai/en/news/mistral-vibe-2-0/">https://mistral.ai/en/news/mistral-vibe-2-0/</a></td>
+<td>27 Jan 2026</td>
+<td>Official blog</td>
+<td>Vibe on Le Chat Pro/Team</td>
+</tr>
+<tr>
+<td class="id">O41</td>
+<td>Mistral — Devstral 2 + Vibe CLI</td>
+<td><a target="_blank" href="https://mistral.ai/news/devstral-2-vibe-cli/">https://mistral.ai/news/devstral-2-vibe-cli/</a></td>
+<td>9 Dec 2025</td>
+<td>Official blog</td>
+<td>Devstral 2 models, open-source CLI</td>
+</tr>
+<tr>
+<td class="id">O42</td>
+<td>Anthropic — Choosing a Claude plan</td>
+<td><a target="_blank" href="https://support.claude.com/en/articles/11049741-choosing-a-claude-plan">https://support.claude.com/en/articles/11049741-choosing-a-claude-plan</a></td>
+<td>2026</td>
+<td>Official doc</td>
+<td>Pro/Max include Claude Code (reference point only)</td>
+</tr>
+<tr>
+<td class="id">O43</td>
+<td>Qwen Code npm README</td>
+<td><a target="_blank" href="https://cdn.jsdelivr.net/npm/@qwen-code/qwen-code@0.17.0/README.md">https://cdn.jsdelivr.net/npm/@qwen-code/qwen-code@0.17.0/README.md</a></td>
+<td>2026</td>
+<td>Official (project)</td>
+<td>Qwen OAuth free tier discontinued 15 Apr 2026</td>
+</tr>
+</tbody>
+</table>
+<h2 id="s1-journalism">Journalism</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Source</th>
+<th>URL</th>
+<th>Published</th>
+<th>Finding</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="id">J1</td>
+<td>TechCrunch — Antigravity 2.0</td>
+<td><a target="_blank" href="https://techcrunch.com/2026/05/19/google-launches-antigravity-2-0-with-an-updated-desktop-app-and-cli-tool/">https://techcrunch.com/2026/05/19/google-launches-antigravity-2-0-with-an-updated-desktop-app-and-cli-tool/</a></td>
+<td>19 May 2026</td>
+<td>Desktop app + CLI launch</td>
+</tr>
+<tr>
+<td class="id">J2</td>
+<td>The Next Web — Antigravity platform</td>
+<td><a target="_blank" href="https://thenextweb.com/news/google-antigravity-2-desktop-cli-sdk-io-2026">https://thenextweb.com/news/google-antigravity-2-desktop-cli-sdk-io-2026</a></td>
+<td>May 2026</td>
+<td>Desktop app, CLI, SDK</td>
+</tr>
+<tr>
+<td class="id">J3</td>
+<td>The Register — Antigravity price protest</td>
+<td><a target="_blank" href="https://www.theregister.com/2026/03/12/users_protest_as_google_antigravity/">https://www.theregister.com/2026/03/12/users_protest_as_google_antigravity/</a></td>
+<td>12 Mar 2026</td>
+<td>User backlash over pricing/quotas</td>
+</tr>
+<tr>
+<td class="id">J4</td>
+<td>TechCrunch — Cognition acquires Windsurf</td>
+<td><a target="_blank" href="https://www.techcrunch.com/2025/07/14/cognition-maker-of-the-ai-coding-agent-devin-acquires-windsurf/">https://www.techcrunch.com/2025/07/14/cognition-maker-of-the-ai-coding-agent-devin-acquires-windsurf/</a></td>
+<td>14 Jul 2025</td>
+<td>Ownership history</td>
+</tr>
+<tr>
+<td class="id">J5</td>
+<td>Fortune — Codex app launch</td>
+<td><a target="_blank" href="https://fortune.com/2026/02/02/openai-launches-codex-app-to-bring-coding-models-to-more-users-openclaw-ai-agents/">https://fortune.com/2026/02/02/openai-launches-codex-app-to-bring-coding-models-to-more-users-openclaw-ai-agents/</a></td>
+<td>2 Feb 2026</td>
+<td>Codex desktop app (macOS)</td>
+</tr>
+<tr>
+<td class="id">J6</td>
+<td>MacRumors — $100 ChatGPT tier</td>
+<td><a target="_blank" href="https://www.macrumors.com/2026/04/09/openai-pro-subscription-tiers/">https://www.macrumors.com/2026/04/09/openai-pro-subscription-tiers/</a></td>
+<td>9 Apr 2026</td>
+<td>New $100 tier for heavier Codex use</td>
+</tr>
+<tr>
+<td class="id">J7</td>
+<td>VentureBeat — Cursor Composer 2</td>
+<td><a target="_blank" href="https://venturebeat.com/technology/cursors-new-coding-model-composer-2-is-here-it-beats-claude-opus-4-6-but">https://venturebeat.com/technology/cursors-new-coding-model-composer-2-is-here-it-beats-claude-opus-4-6-but</a></td>
+<td>Mar 2026</td>
+<td>Composer 2 release</td>
+</tr>
+<tr>
+<td class="id">J8</td>
+<td>InfoWorld — GitHub multi-agent overhaul</td>
+<td><a target="_blank" href="https://www.infoworld.com/article/4242710/github-bets-on-multi-agent-software-development-with-copilot-overhaul.html">https://www.infoworld.com/article/4242710/github-bets-on-multi-agent-software-development-with-copilot-overhaul.html</a></td>
+<td>Oct 2026</td>
+<td>Universe 2026 coverage</td>
+</tr>
+<tr>
+<td class="id">J9</td>
+<td>The Next Web — Copilot Fusion</td>
+<td><a target="_blank" href="https://thenextweb.com/news/github-universe-copilot-fusion-octoverse-agents">https://thenextweb.com/news/github-universe-copilot-fusion-octoverse-agents</a></td>
+<td>Oct 2026</td>
+<td>Copilot Fusion launch</td>
+</tr>
+<tr>
+<td class="id">J10</td>
+<td>TechRadar — Google kills Jules</td>
+<td><a target="_blank" href="https://techradar.com/pro/google-kills-off-jules-its-ai-coding-agent-which-promised-to-do-all-the-jobs-you-didnt-want-to">https://techradar.com/pro/google-kills-off-jules-its-ai-coding-agent-which-promised-to-do-all-the-jobs-you-didnt-want-to</a></td>
+<td>2026</td>
+<td>Jules wind-down</td>
+</tr>
+<tr>
+<td class="id">J11</td>
+<td>TechRepublic — Firebase Studio shutdown</td>
+<td><a target="_blank" href="https://www.techrepublic.com/article/news-firebase-studio-shutdown-march-2027-migration/">https://www.techrepublic.com/article/news-firebase-studio-shutdown-march-2027-migration/</a></td>
+<td>2026</td>
+<td>Shutdown March 2027</td>
+</tr>
+<tr>
+<td class="id">J12</td>
+<td>VentureBeat — Meta Muse Code</td>
+<td><a target="_blank" href="https://venturebeat.com/ai/meta-enters-the-ai-coding-wars-with-muse-spark-1-2-and-muse-code-with-persistent-async-background-agents/">https://venturebeat.com/ai/meta-enters-the-ai-coding-wars-with-muse-spark-1-2-and-muse-code-with-persistent-async-background-agents/</a></td>
+<td>Aug 2026</td>
+<td>Muse Code + Muse Spark 1.2</td>
+</tr>
+<tr>
+<td class="id">J13</td>
+<td>InfoWorld — Muse Code</td>
+<td><a target="_blank" href="https://www.infoworld.com/article/4206084/meta-launches-muse-code-for-complex-software-work-with-persistent-ai-agents.html">https://www.infoworld.com/article/4206084/meta-launches-muse-code-for-complex-software-work-with-persistent-ai-agents.html</a></td>
+<td>Aug 2026</td>
+<td>Persistent background agents</td>
+</tr>
+<tr>
+<td class="id">J14</td>
+<td>The Register — Trae telemetry</td>
+<td><a target="_blank" href="https://www.theregister.com/2025/07/28/bytedance_trae_telemetry/">https://www.theregister.com/2025/07/28/bytedance_trae_telemetry/</a></td>
+<td>28 Jul 2025</td>
+<td>Telemetry continued with tracking disabled (report predates 2026 builds)</td>
+</tr>
+<tr>
+<td class="id">J15</td>
+<td>The Register — Kiro pricing backlash</td>
+<td><a target="_blank" href="https://www.theregister.com/2025/08/18/aws_updated_kiro_pricing/">https://www.theregister.com/2025/08/18/aws_updated_kiro_pricing/</a></td>
+<td>18 Aug 2025</td>
+<td>2025 pricing criticised; AWS cited a bug</td>
+</tr>
+<tr>
+<td class="id">J16</td>
+<td>TechTarget — Kiro coding agents</td>
+<td><a target="_blank" href="https://www.techtarget.com/it-infrastructure/news/366627715/AWS-Kiro-coding-agents-highlight-spec-driven-development">https://www.techtarget.com/it-infrastructure/news/366627715/AWS-Kiro-coding-agents-highlight-spec-driven-development</a></td>
+<td>2026</td>
+<td>Spec-driven workflow; Pro+ tier</td>
+</tr>
+<tr>
+<td class="id">J17</td>
+<td>The Register — Augment pricing model</td>
+<td><a target="_blank" href="https://www.theregister.com/2025/10/15/augment_pricing_model/">https://www.theregister.com/2025/10/15/augment_pricing_model/</a></td>
+<td>15 Oct 2025</td>
+<td>Pricing history</td>
+</tr>
+<tr>
+<td class="id">J18</td>
+<td>DevOps.com — JetBrains Air + Junie CLI</td>
+<td><a target="_blank" href="https://devops.com/jetbrains-launches-air-and-junie-cli-to-blend-traditional-ide-with-ai-agents/">https://devops.com/jetbrains-launches-air-and-junie-cli-to-blend-traditional-ide-with-ai-agents/</a></td>
+<td>2026</td>
+<td>Air launch coverage</td>
+</tr>
+<tr>
+<td class="id">J19</td>
+<td>Fast Company — Warp</td>
+<td><a target="_blank" href="https://www.fastcompany.com/91489692/warp-unveils-new-software-for-collaborative-ai-coding">https://www.fastcompany.com/91489692/warp-unveils-new-software-for-collaborative-ai-coding</a></td>
+<td>2026</td>
+<td>Warp collaborative AI coding</td>
+</tr>
+<tr>
+<td class="id">J20</td>
+<td>InfoWorld — guide to AI dev environments</td>
+<td><a target="_blank" href="https://www.infoworld.com/article/4206868/a-brief-guide-to-ai-powered-software-development-environments.html">https://www.infoworld.com/article/4206868/a-brief-guide-to-ai-powered-software-development-environments.html</a></td>
+<td>2026</td>
+<td>Market overview</td>
+</tr>
+<tr>
+<td class="id">J21</td>
+<td>Unite.ai / Taiwan News — Emergent Series C</td>
+<td><a target="_blank" href="https://www.taiwannews.com.tw/en/news/6403445">https://www.taiwannews.com.tw/en/news/6403445</a></td>
+<td>17 Jul 2026</td>
+<td>$130M Series C at $1.5B (company press release)</td>
+</tr>
+<tr>
+<td class="id">J22</td>
+<td>eWeek — Emergent Series B</td>
+<td><a target="_blank" href="https://www.eweek.com/news/emergent-vibe-coding-funding/">https://www.eweek.com/news/emergent-vibe-coding-funding/</a></td>
+<td>Jan 2026</td>
+<td>$70M Series B</td>
+</tr>
+</tbody>
+</table>
+<h2 id="s1-third-party-trackers-and-blogs-used-only-for-cross-checking-prices-and-dates">Third-party trackers and blogs (used only for cross-checking prices and dates)</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Source</th>
+<th>URL</th>
+<th>Finding</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="id">T1</td>
+<td>DEV — "Windsurf is now Devin Desktop"</td>
+<td><a target="_blank" href="https://dev.to/jovan_chan_9500711396d4e6/windsurf-is-now-devin-desktop-what-the-june-2-rebrand-agent-command-center-default-surface-and-5d0i">https://dev.to/jovan_chan_9500711396d4e6/windsurf-is-now-devin-desktop-what-the-june-2-rebrand-agent-command-center-default-surface-and-5d0i</a></td>
+<td>Rebrand date 2 Jun 2026</td>
+</tr>
+<tr>
+<td class="id">T2</td>
+<td>Digital Applied — Windsurf to Devin Desktop</td>
+<td><a target="_blank" href="https://digitalapplied.com/blog/windsurf-becomes-devin-desktop-ide-migration-2026">https://digitalapplied.com/blog/windsurf-becomes-devin-desktop-ide-migration-2026</a></td>
+<td>Migration notes (5 Jun 2026)</td>
+</tr>
+<tr>
+<td class="id">T3</td>
+<td>PricingSaaS — Windsurf</td>
+<td><a target="_blank" href="https://pricingsaas.com/companies/windsurf">https://pricingsaas.com/companies/windsurf</a></td>
+<td>Plans incl. Teams</td>
+</tr>
+<tr>
+<td class="id">T4</td>
+<td>eesel — Codex pricing</td>
+<td><a target="_blank" href="https://eesel.ai/blog/openai-codex-pricing">https://eesel.ai/blog/openai-codex-pricing</a></td>
+<td>Plan lineup, credit change dates</td>
+</tr>
+<tr>
+<td class="id">T5</td>
+<td>UI Bakery — Codex pricing</td>
+<td><a target="_blank" href="https://uibakery.io/blog/openai-codex-pricing">https://uibakery.io/blog/openai-codex-pricing</a></td>
+<td>Credits and rate card</td>
+</tr>
+<tr>
+<td class="id">T6</td>
+<td>DEV — Cursor pricing 2026</td>
+<td><a target="_blank" href="https://dev.to/rahulxsingh/cursor-pricing-in-2026-hobby-pro-pro-ultra-teams-and-enterprise-plans-explained-4b89">https://dev.to/rahulxsingh/cursor-pricing-in-2026-hobby-pro-pro-ultra-teams-and-enterprise-plans-explained-4b89</a></td>
+<td>Pro+ $60, Ultra $200 (third-party)</td>
+</tr>
+<tr>
+<td class="id">T7</td>
+<td>Finout — Cursor pricing changes</td>
+<td><a target="_blank" href="https://www.finout.io/blog/what-happened-to-cursor-pricing-2026-guide-5-cost-cutting-tips">https://www.finout.io/blog/what-happened-to-cursor-pricing-2026-guide-5-cost-cutting-tips</a></td>
+<td>Auto mode joining the meter (Aug 2026)</td>
+</tr>
+<tr>
+<td class="id">T8</td>
+<td>DEV — Antigravity 2.0 review</td>
+<td><a target="_blank" href="https://dev.to/jovan_chan_9500711396d4e6/google-antigravity-20-review-2026-browser-subagent-20month-pro-and-the-quota-problem-6ob">https://dev.to/jovan_chan_9500711396d4e6/google-antigravity-20-review-2026-browser-subagent-20month-pro-and-the-quota-problem-6ob</a></td>
+<td>Quota complaints</td>
+</tr>
+<tr>
+<td class="id">T9</td>
+<td>Korben — Antigravity pricing</td>
+<td><a target="_blank" href="https://korben.info/en/google-antigravity-free-to-275-per-month.html">https://korben.info/en/google-antigravity-free-to-275-per-month.html</a></td>
+<td>Price escalation complaint</td>
+</tr>
+<tr>
+<td class="id">T10</td>
+<td>DEV — Copilot Pro tier paused</td>
+<td><a target="_blank" href="https://dev.to/techsifted/github-copilot-pricing-2026-pro-tier-paused-what-you-need-to-know-jh2">https://dev.to/techsifted/github-copilot-pricing-2026-pro-tier-paused-what-you-need-to-know-jh2</a></td>
+<td>Individual sign-up pause claim</td>
+</tr>
+<tr>
+<td class="id">T11</td>
+<td>Tech Insider — Copilot usage billing</td>
+<td><a target="_blank" href="https://tech-insider.org/ie/github-copilot-usage-based-billing-2026/">https://tech-insider.org/ie/github-copilot-usage-based-billing-2026/</a></td>
+<td>AI Credits at $0.01</td>
+</tr>
+<tr>
+<td class="id">T12</td>
+<td>Morph — Kiro pricing</td>
+<td><a target="_blank" href="https://www.morphllm.com/kiro-pricing">https://www.morphllm.com/kiro-pricing</a></td>
+<td>Credit allowances</td>
+</tr>
+<tr>
+<td class="id">T13</td>
+<td>AlternativeTo — Replit plan restructure</td>
+<td><a target="_blank" href="https://alternativeto.net/news/2026/2/replit-restructures-plans-with-lower-core-pricing-and-launches-pro-for-advanced-teams">https://alternativeto.net/news/2026/2/replit-restructures-plans-with-lower-core-pricing-and-launches-pro-for-advanced-teams</a></td>
+<td>Core $20, Pro launch</td>
+</tr>
+<tr>
+<td class="id">T14</td>
+<td>eesel — Lovable pricing</td>
+<td><a target="_blank" href="https://www.eesel.ai/blog/lovable-pricing">https://www.eesel.ai/blog/lovable-pricing</a></td>
+<td>Plans, credits, hidden costs</td>
+</tr>
+<tr>
+<td class="id">T15</td>
+<td>Activepieces — Lovable Cloud pricing</td>
+<td><a target="_blank" href="https://www.activepieces.com/blog/lovable-cloud-pricing-in-2026-and-what-a-build-costs">https://www.activepieces.com/blog/lovable-cloud-pricing-in-2026-and-what-a-build-costs</a></td>
+<td>Cloud usage costs</td>
+</tr>
+<tr>
+<td class="id">T16</td>
+<td>Dupple — Bolt pricing</td>
+<td><a target="_blank" href="https://dupple.com/learn/bolt-new-pricing">https://dupple.com/learn/bolt-new-pricing</a></td>
+<td>Free/Pro/Teams</td>
+</tr>
+<tr>
+<td class="id">T17</td>
+<td>UI Bakery — v0 pricing</td>
+<td><a target="_blank" href="https://uibakery.io/blog/vercel-v0-pricing-explained-what-you-get-and-how-it-compares">https://uibakery.io/blog/vercel-v0-pricing-explained-what-you-get-and-how-it-compares</a></td>
+<td>Tiers, credits</td>
+</tr>
+<tr>
+<td class="id">T18</td>
+<td>Morph — Base44 review</td>
+<td><a target="_blank" href="https://www.morphllm.com/base44-review">https://www.morphllm.com/base44-review</a></td>
+<td>Export / lock-in notes</td>
+</tr>
+<tr>
+<td class="id">T19</td>
+<td>Coddy — Base44 review</td>
+<td><a target="_blank" href="https://coddy.tech/build/vs/base44">https://coddy.tech/build/vs/base44</a></td>
+<td>Backend non-portable in ZIP exports</td>
+</tr>
+<tr>
+<td class="id">T20</td>
+<td>Tailkits — Base44</td>
+<td><a target="_blank" href="https://tailkits.com/tools/base44/">https://tailkits.com/tools/base44/</a></td>
+<td>Builder tier features</td>
+</tr>
+<tr>
+<td class="id">T21</td>
+<td>Fourweekmba — Jules exit guide</td>
+<td><a target="_blank" href="https://fourweekmba.com/ai-google-shuts-jules-exit-guide-points-users-to-claude-code/">https://fourweekmba.com/ai-google-shuts-jules-exit-guide-points-users-to-claude-code/</a></td>
+<td>Wind-down by 31 Dec 2026</td>
+</tr>
+<tr>
+<td class="id">T22</td>
+<td>wetheflywheel — open-source agents</td>
+<td><a target="_blank" href="https://wetheflywheel.com/en/guides/open-source-ai-coding-agents-2026/">https://wetheflywheel.com/en/guides/open-source-ai-coding-agents-2026/</a></td>
+<td>Cline/Kilo/OpenCode comparison</td>
+</tr>
+<tr>
+<td class="id">T23</td>
+<td>Kilo — Roo vs Cline vs Kilo</td>
+<td><a target="_blank" href="https://kilo.ai/compare/roo-vs-cline-vs-kilo">https://kilo.ai/compare/roo-vs-cline-vs-kilo</a></td>
+<td>Roo archived 15 May 2026 (vendor page)</td>
+</tr>
+<tr>
+<td class="id">T24</td>
+<td>fast.io — Augment review</td>
+<td><a target="_blank" href="https://fast.io/resources/augment-ai-review-2026/">https://fast.io/resources/augment-ai-review-2026/</a></td>
+<td>Completions sunset; Harness move</td>
+</tr>
+<tr>
+<td class="id">T25</td>
+<td>Developers Digest — Droid plans</td>
+<td><a target="_blank" href="https://www.developersdigest.tech/coding-agent-plans/droid">https://www.developersdigest.tech/coding-agent-plans/droid</a></td>
+<td>Factory tiers</td>
+</tr>
+<tr>
+<td class="id">T26</td>
+<td>Paralect — top agentic IDEs</td>
+<td><a target="_blank" href="https://www.paralect.com/stack/top-agentic-ides">https://www.paralect.com/stack/top-agentic-ides</a></td>
+<td>Market overview</td>
+</tr>
+<tr>
+<td class="id">T27</td>
+<td>Terminal Trove — Kimi vs Qwen</td>
+<td><a target="_blank" href="https://terminaltrove.com/compare/ai-coding-agents/kimi-cli-vs-qwen-code/">https://terminaltrove.com/compare/ai-coding-agents/kimi-cli-vs-qwen-code/</a></td>
+<td>Apache-2.0 licensing</td>
+</tr>
+<tr>
+<td class="id">T28</td>
+<td>Zapier — Lovable vs Bolt</td>
+<td><a target="_blank" href="https://zapier.com/blog/lovable-vs-bolt/">https://zapier.com/blog/lovable-vs-bolt/</a></td>
+<td>Category A positioning (Jul 2026)</td>
+</tr>
+<tr>
+<td class="id">T29</td>
+<td>Morph — best vibe coding tools</td>
+<td><a target="_blank" href="https://www.morphllm.com/best-vibe-coding-tools">https://www.morphllm.com/best-vibe-coding-tools</a></td>
+<td>Category A landscape incl. Emergent</td>
+</tr>
+<tr>
+<td class="id">T30</td>
+<td>Vellum — best AI coding agents</td>
+<td><a target="_blank" href="https://www.vellum.ai/blog/best-ai-coding-agents">https://www.vellum.ai/blog/best-ai-coding-agents</a></td>
+<td>Market overview (secondary)</td>
+</tr>
+</tbody>
+</table></section><section class="part" id="appC"><div class="part-head"><div class="part-label">APPENDIX C</div><h1>Phase 2 sources</h1></div>
+<p>All accessed <strong>2026-12-02</strong> through search-engine results (direct page access blocked). YouTube sources
+are listed separately in <span class="ref"><code>youtube_register.csv</code></span>.</p>
+<h2 id="s2-trust-privacy-and-compliance">Trust, privacy and compliance</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Source</th>
+<th>URL</th>
+<th>Type</th>
+<th>Finding</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="id">P1</td>
+<td>Cursor — Security</td>
+<td><a target="_blank" href="https://cursor.com/security">https://cursor.com/security</a></td>
+<td>Official</td>
+<td>SOC 2 Type II (report on request), annual pentests</td>
+</tr>
+<tr>
+<td class="id">P2</td>
+<td>Cursor — Privacy help</td>
+<td><a target="_blank" href="https://cursor.com/help/security-and-privacy/privacy">https://cursor.com/help/security-and-privacy/privacy</a></td>
+<td>Official doc</td>
+<td>Privacy Mode: no training, ZDR with providers; DPA excludes individual plans; ZDR not for own API keys</td>
+</tr>
+<tr>
+<td class="id">P3</td>
+<td>Cursor — Privacy and data governance</td>
+<td><a target="_blank" href="https://cursor.com/docs/enterprise/privacy-and-data-governance">https://cursor.com/docs/enterprise/privacy-and-data-governance</a></td>
+<td>Official doc</td>
+<td>Enterprise enforcement of Privacy Mode</td>
+</tr>
+<tr>
+<td class="id">P4</td>
+<td>OpenAI — Business data privacy, security and compliance</td>
+<td><a target="_blank" href="https://openai.com/business-data/">https://openai.com/business-data/</a></td>
+<td>Official</td>
+<td>No training on Business/Enterprise/Edu/API by default; SOC 2 Type 2, ISO 27001, CSA STAR</td>
+</tr>
+<tr>
+<td class="id">P5</td>
+<td>OpenAI Help — How your data is used to improve model performance</td>
+<td><a target="_blank" href="https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance">https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance</a></td>
+<td>Official doc</td>
+<td>Personal Free/Plus/Pro share data by default; opt-out toggle</td>
+</tr>
+<tr>
+<td class="id">P6</td>
+<td>OpenAI Help — Data controls FAQ</td>
+<td><a target="_blank" href="https://help.openai.com/en/articles/7730893-data-controls-faq">https://help.openai.com/en/articles/7730893-data-controls-faq</a></td>
+<td>Official doc</td>
+<td>Separate Codex "Include environments" training setting</td>
+</tr>
+<tr>
+<td class="id">P7</td>
+<td>OpenAI — Running Codex safely</td>
+<td><a target="_blank" href="https://openai.com/index/running-codex-safely/">https://openai.com/index/running-codex-safely/</a></td>
+<td>Official blog</td>
+<td>Sandbox, approvals, admin requirements.toml, compliance logs</td>
+</tr>
+<tr>
+<td class="id">P8</td>
+<td>OpenAI — Codex agent approvals &amp; security</td>
+<td><a target="_blank" href="https://developers.openai.com/codex/agent-approvals-security">https://developers.openai.com/codex/agent-approvals-security</a></td>
+<td>Official doc</td>
+<td>Sandbox modes and approval presets</td>
+</tr>
+<tr>
+<td class="id">P9</td>
+<td>Devin docs — Security (admin)</td>
+<td><a target="_blank" href="https://docs.devin.ai/admin/security">https://docs.devin.ai/admin/security</a></td>
+<td>Official doc</td>
+<td>SOC 2 Type II; training default on with opt-out → ZDR</td>
+</tr>
+<tr>
+<td class="id">P10</td>
+<td>Devin docs — Enterprise security</td>
+<td><a target="_blank" href="https://docs.devin.ai/enterprise/security-access/security/enterprise-security">https://docs.devin.ai/enterprise/security-access/security/enterprise-security</a></td>
+<td>Official doc</td>
+<td>"Does not train on customer data by default" (conflicts with P9)</td>
+</tr>
+<tr>
+<td class="id">P11</td>
+<td>Google AI forum — Is prompt data used for training</td>
+<td><a target="_blank" href="https://discuss.ai.google.dev/t/is-prompt-data-used-for-training/187167">https://discuss.ai.google.dev/t/is-prompt-data-used-for-training/187167</a></td>
+<td>Vendor forum</td>
+<td>Staff reply: consumer and Free plans not used for training</td>
+</tr>
+<tr>
+<td class="id">P12</td>
+<td>Google AI forum — Telemetry off: what does it stop?</td>
+<td><a target="_blank" href="https://discuss.ai.google.dev/t/personal-google-ai-ultra-what-exactly-does-enable-telemetry-off-stop-training-retention-human-review/191335">https://discuss.ai.google.dev/t/personal-google-ai-ultra-what-exactly-does-enable-telemetry-off-stop-training-retention-human-review/191335</a></td>
+<td>Vendor forum</td>
+<td>Users cite Section 5 / telemetry toggle</td>
+</tr>
+<tr>
+<td class="id">P13</td>
+<td>Antigravity — Terms</td>
+<td><a target="_blank" href="https://antigravity.google/terms">https://antigravity.google/terms</a></td>
+<td>Official</td>
+<td>Not retrieved (to read in Phase 3)</td>
+</tr>
+<tr>
+<td class="id">P14</td>
+<td>GitHub blog — Updates to Copilot interaction data usage policy</td>
+<td><a target="_blank" href="https://github.blog/news-insights/product-news/updates-to-github-copilot-interaction-data-usage-policy/">https://github.blog/news-insights/product-news/updates-to-github-copilot-interaction-data-usage-policy/</a></td>
+<td>Official blog</td>
+<td>Individual-plan interaction data used for training unless opted out</td>
+</tr>
+<tr>
+<td class="id">P15</td>
+<td>GitHub changelog — Privacy Statement and ToS updates (25 Mar 2026)</td>
+<td><a target="_blank" href="https://github.blog/changelog/2026-03-25-updates-to-our-privacy-statement-and-terms-of-service-how-we-use-your-data/">https://github.blog/changelog/2026-03-25-updates-to-our-privacy-statement-and-terms-of-service-how-we-use-your-data/</a></td>
+<td>Official</td>
+<td>Policy change</td>
+</tr>
+<tr>
+<td class="id">P16</td>
+<td>InfoQ — Copilot training data</td>
+<td><a target="_blank" href="https://infoq.com/news/2026/04/github-copilot-training-data">https://infoq.com/news/2026/04/github-copilot-training-data</a></td>
+<td>Journalism</td>
+<td>Coverage of policy</td>
+</tr>
+<tr>
+<td class="id">P17</td>
+<td>GitHub changelog — Copilot compliance SOC 2 / ISO scope (2024)</td>
+<td><a target="_blank" href="https://github.blog/changelog/2024-06-03-github-copilot-compliance-soc-2-type-1-report-and-iso-iec-270012013-certification-scope/">https://github.blog/changelog/2024-06-03-github-copilot-compliance-soc-2-type-1-report-and-iso-iec-270012013-certification-scope/</a></td>
+<td>Official</td>
+<td>ISO 27001 scope: Copilot Business/Enterprise</td>
+</tr>
+<tr>
+<td class="id">P18</td>
+<td>GitHub Copilot Trust Center</td>
+<td><a target="_blank" href="https://resources.github.com/copilot-trust-center">https://resources.github.com/copilot-trust-center</a></td>
+<td>Official</td>
+<td>Certifications list</td>
+</tr>
+<tr>
+<td class="id">P19</td>
+<td>GitHub changelog — Changes to Copilot plans for individuals (20 Apr 2026)</td>
+<td><a target="_blank" href="https://github.blog/changelog/2026-04-20-changes-to-github-copilot-plans-for-individuals/">https://github.blog/changelog/2026-04-20-changes-to-github-copilot-plans-for-individuals/</a></td>
+<td>Official</td>
+<td>Sign-up pause</td>
+</tr>
+<tr>
+<td class="id">P20</td>
+<td>GitHub community — Usage-based billing FAQ</td>
+<td><a target="_blank" href="https://github.com/orgs/community/discussions/197089">https://github.com/orgs/community/discussions/197089</a></td>
+<td>Vendor community</td>
+<td>Reopening and billing</td>
+</tr>
+<tr>
+<td class="id">P21</td>
+<td>InfoWorld — GitHub pauses new Copilot sign-ups</td>
+<td><a target="_blank" href="https://www.infoworld.com/article/4161278/github-s-new-copilot-sign-ups-as-agentic-ai-strains-infrastructure.html">https://www.infoworld.com/article/4161278/github-s-new-copilot-sign-ups-as-agentic-ai-strains-infrastructure.html</a></td>
+<td>Journalism</td>
+<td>Pause cause: compute demand</td>
+</tr>
+<tr>
+<td class="id">P22</td>
+<td>The Register — GitHub grounds Copilot accounts</td>
+<td><a target="_blank" href="https://www.theregister.com/2026/04/20/microsofts_github_grounds_copilot_account/">https://www.theregister.com/2026/04/20/microsofts_github_grounds_copilot_account/</a></td>
+<td>Journalism</td>
+<td>Pause coverage</td>
+</tr>
+<tr>
+<td class="id">P23</td>
+<td>Kiro — Data protection</td>
+<td><a target="_blank" href="https://kiro.dev/docs/privacy-and-security/data-protection/">https://kiro.dev/docs/privacy-and-security/data-protection/</a></td>
+<td>Official doc</td>
+<td>Pro/Enterprise not used for training; Free opt-out</td>
+</tr>
+<tr>
+<td class="id">P24</td>
+<td>Kiro — Compliance validation</td>
+<td><a target="_blank" href="https://kiro.dev/docs/privacy-and-security/compliance-validation/">https://kiro.dev/docs/privacy-and-security/compliance-validation/</a></td>
+<td>Official doc</td>
+<td>AWS compliance programmes, HIPAA</td>
+</tr>
+<tr>
+<td class="id">P25</td>
+<td>Replit — Information security overview</td>
+<td><a target="_blank" href="https://docs.replit.com/teams/information-security/overview">https://docs.replit.com/teams/information-security/overview</a></td>
+<td>Official doc</td>
+<td>SOC 2 Type II; GCP US hosting; AES-256</td>
+</tr>
+<tr>
+<td class="id">P26</td>
+<td>Replit — Shared responsibility model</td>
+<td><a target="_blank" href="https://docs.replit.com/references/security/shared-responsibility-model">https://docs.replit.com/references/security/shared-responsibility-model</a></td>
+<td>Official doc</td>
+<td>Responsibility split</td>
+</tr>
+</tbody>
+</table>
+<h2 id="s2-vulnerabilities-and-incidents">Vulnerabilities and incidents</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Source</th>
+<th>URL</th>
+<th>Type</th>
+<th>Finding</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="id">V1</td>
+<td>OpenAI advisory CVE-2026-19591</td>
+<td><a target="_blank" href="https://openai.com/security/advisories/cve-2026-19591/">https://openai.com/security/advisories/cve-2026-19591/</a></td>
+<td>Vendor advisory</td>
+<td>PowerShell approval bypass</td>
+</tr>
+<tr>
+<td class="id">V2</td>
+<td>OpenAI advisory CVE-2026-19590</td>
+<td><a target="_blank" href="https://openai.com/security/advisories/cve-2026-19590/">https://openai.com/security/advisories/cve-2026-19590/</a></td>
+<td>Vendor advisory</td>
+<td>Git hook in Desktop</td>
+</tr>
+<tr>
+<td class="id">V3</td>
+<td>OpenAI advisory CVE-2026-19592</td>
+<td><a target="_blank" href="https://openai.com/security/advisories/cve-2026-19592/">https://openai.com/security/advisories/cve-2026-19592/</a></td>
+<td>Vendor advisory</td>
+<td>Git fsmonitor</td>
+</tr>
+<tr>
+<td class="id">V4</td>
+<td>OpenAI advisory CVE-2026-19593</td>
+<td><a target="_blank" href="https://openai.com/security/advisories/cve-2026-19593/">https://openai.com/security/advisories/cve-2026-19593/</a></td>
+<td>Vendor advisory</td>
+<td>Git attribute filter (Desktop)</td>
+</tr>
+<tr>
+<td class="id">V5</td>
+<td>OpenAI advisory CVE-2025-59532</td>
+<td><a target="_blank" href="https://openai.com/security/advisories/cve-2025-59532/">https://openai.com/security/advisories/cve-2025-59532/</a></td>
+<td>Vendor advisory</td>
+<td>Sandbox write outside workspace</td>
+</tr>
+<tr>
+<td class="id">V6</td>
+<td>NVD — CVE-2025-61260</td>
+<td><a target="_blank" href="https://nvd.nist.gov/vuln/detail/CVE-2025-61260">https://nvd.nist.gov/vuln/detail/CVE-2025-61260</a></td>
+<td>Official registry</td>
+<td>Codex CLI MCP config command injection</td>
+</tr>
+<tr>
+<td class="id">V7</td>
+<td>Check Point — Cursor MCPoison</td>
+<td><a target="_blank" href="https://research.checkpoint.com/2025/cursor-vulnerability-mcpoison/">https://research.checkpoint.com/2025/cursor-vulnerability-mcpoison/</a></td>
+<td>Security research</td>
+<td>MCP trust bypass</td>
+</tr>
+<tr>
+<td class="id">V8</td>
+<td>Tenable — CVE-2025-54135/54136 FAQ</td>
+<td><a target="_blank" href="https://www.tenable.com/blog/faq-cve-2025-54135-cve-2025-54136-vulnerabilities-in-cursor-curxecute-mcpoison">https://www.tenable.com/blog/faq-cve-2025-54135-cve-2025-54136-vulnerabilities-in-cursor-curxecute-mcpoison</a></td>
+<td>Security research</td>
+<td>CurXecute + MCPoison</td>
+</tr>
+<tr>
+<td class="id">V9</td>
+<td>Tenable — CVE-2026-22708</td>
+<td><a target="_blank" href="https://www.tenable.com/cve/CVE-2026-22708">https://www.tenable.com/cve/CVE-2026-22708</a></td>
+<td>Registry</td>
+<td>Shell built-in approval bypass (CVSS v4 9.2)</td>
+</tr>
+<tr>
+<td class="id">V10</td>
+<td>The Register — MCPoison</td>
+<td><a target="_blank" href="https://www.theregister.com/2025/08/05/mcpoison_bug_abuses_cursor_mcp/">https://www.theregister.com/2025/08/05/mcpoison_bug_abuses_cursor_mcp/</a></td>
+<td>Journalism</td>
+<td>Persistent code execution via MCP</td>
+</tr>
+<tr>
+<td class="id">V11</td>
+<td>DEV/Armor1 — CVE-2026-26268</td>
+<td><a target="_blank" href="https://dev.to/armor1ai/how-to-check-if-youre-affected-by-cve-2026-26268-in-cursor-and-what-to-do-4nd2">https://dev.to/armor1ai/how-to-check-if-youre-affected-by-cve-2026-26268-in-cursor-and-what-to-do-4nd2</a></td>
+<td>Blog</td>
+<td>Malicious repo during git op (secondary)</td>
+</tr>
+<tr>
+<td class="id">V12</td>
+<td>Simon Willison — Antigravity exfiltrates data</td>
+<td><a target="_blank" href="https://simonwillison.net/2025/Nov/25/google-antigravity-exfiltrates-data/">https://simonwillison.net/2025/Nov/25/google-antigravity-exfiltrates-data/</a></td>
+<td>Independent expert</td>
+<td>PromptArmor finding; "known issue"</td>
+</tr>
+<tr>
+<td class="id">V13</td>
+<td>CyberScoop — Antigravity sandbox escape</td>
+<td><a target="_blank" href="https://cyberscoop.com/google-antigravity-pillar-security-agent-sandbox-escape-remote-code-execution/">https://cyberscoop.com/google-antigravity-pillar-security-agent-sandbox-escape-remote-code-execution/</a></td>
+<td>Journalism</td>
+<td>Secure Mode bypass RCE</td>
+</tr>
+<tr>
+<td class="id">V14</td>
+<td>CSA research note — agentic IDE sandbox escape</td>
+<td><a target="_blank" href="https://labs.cloudsecurityalliance.org/research/csa-research-note-agentic-ide-prompt-injection-sandbox-esc">https://labs.cloudsecurityalliance.org/research/csa-research-note-agentic-ide-prompt-injection-sandbox-esc</a></td>
+<td>Independent research</td>
+<td>22 Apr 2026 note</td>
+</tr>
+<tr>
+<td class="id">V15</td>
+<td>TechRadar — Antigravity security issues</td>
+<td><a target="_blank" href="https://www.techradar.com/pro/googles-ai-powered-antigravity-ide-already-has-some-worrying-security-issues">https://www.techradar.com/pro/googles-ai-powered-antigravity-ide-already-has-some-worrying-security-issues</a></td>
+<td>Journalism</td>
+<td>Early issues</td>
+</tr>
+<tr>
+<td class="id">V16</td>
+<td>Legit Security — CamoLeak</td>
+<td><a target="_blank" href="https://legitsecurity.com/blog/camoleak-critical-github-copilot-vulnerability-leaks-private-source-code">https://legitsecurity.com/blog/camoleak-critical-github-copilot-vulnerability-leaks-private-source-code</a></td>
+<td>Security research</td>
+<td>CVSS 9.6 exfiltration</td>
+</tr>
+<tr>
+<td class="id">V17</td>
+<td>The Register — Copilot Chat vulnerability</td>
+<td><a target="_blank" href="https://www.theregister.com/2025/10/09/github_copilot_chat_vulnerability/">https://www.theregister.com/2025/10/09/github_copilot_chat_vulnerability/</a></td>
+<td>Journalism</td>
+<td>CamoLeak coverage</td>
+</tr>
+<tr>
+<td class="id">V18</td>
+<td>AWS bulletin 2026-001</td>
+<td><a target="_blank" href="https://aws.amazon.com/security/security-bulletins/2026-001-AWS/">https://aws.amazon.com/security/security-bulletins/2026-001-AWS/</a></td>
+<td>Vendor advisory</td>
+<td>Kiro fix</td>
+</tr>
+<tr>
+<td class="id">V19</td>
+<td>AWS bulletin 2026-009</td>
+<td><a target="_blank" href="https://aws.amazon.com/security/security-bulletins/2026-009-AWS">https://aws.amazon.com/security/security-bulletins/2026-009-AWS</a></td>
+<td>Vendor advisory</td>
+<td>Kiro fix</td>
+</tr>
+<tr>
+<td class="id">V20</td>
+<td>AWS bulletin 2026-074</td>
+<td><a target="_blank" href="https://aws.amazon.com/security/security-bulletins/2026-074-aws/">https://aws.amazon.com/security/security-bulletins/2026-074-aws/</a></td>
+<td>Vendor advisory</td>
+<td>Kiro fix</td>
+</tr>
+<tr>
+<td class="id">V21</td>
+<td>Intezer — RCE in Kiro</td>
+<td><a target="_blank" href="https://research.intezer.com/blog/2026/07/remote-code-execution-kiro/">https://research.intezer.com/blog/2026/07/remote-code-execution-kiro/</a></td>
+<td>Security research</td>
+<td>Hidden web-page instruction → RCE</td>
+</tr>
+<tr>
+<td class="id">V22</td>
+<td>The Hacker News — AWS Kiro flaw</td>
+<td><a target="_blank" href="https://thehackernews.com/2026/07/aws-kiro-flaw-let-poisoned-web-page.html">https://thehackernews.com/2026/07/aws-kiro-flaw-let-poisoned-web-page.html</a></td>
+<td>Journalism</td>
+<td>Coverage of V21</td>
+</tr>
+<tr>
+<td class="id">V23</td>
+<td>INCIBE — CVE-2026-95985</td>
+<td><a target="_blank" href="https://www.incibe.es/en/incibe-cert/early-warning/vulnerabilities/cve-2026-95985">https://www.incibe.es/en/incibe-cert/early-warning/vulnerabilities/cve-2026-95985</a></td>
+<td>Registry</td>
+<td>Kiro file-write tool, fixed 1.0.242</td>
+</tr>
+<tr>
+<td class="id">V24</td>
+<td>The Register — Replit SaaStr response</td>
+<td><a target="_blank" href="https://www.theregister.com/2025/07/22/replit_saastr_response/">https://www.theregister.com/2025/07/22/replit_saastr_response/</a></td>
+<td>Journalism</td>
+<td>DB deletion + safeguards</td>
+</tr>
+<tr>
+<td class="id">V25</td>
+<td>eWeek — Replit DB deletion</td>
+<td><a target="_blank" href="https://www.eweek.com/news/replit-ai-coding-assistant-failure/">https://www.eweek.com/news/replit-ai-coding-assistant-failure/</a></td>
+<td>Journalism</td>
+<td>Incident details</td>
+</tr>
+<tr>
+<td class="id">V26</td>
+<td>The Register — Lovable denies data leak</td>
+<td><a target="_blank" href="https://www.theregister.com/2026/04/20/lovable_denies_data_leak/">https://www.theregister.com/2026/04/20/lovable_denies_data_leak/</a></td>
+<td>Journalism</td>
+<td>Apr 2026 BOLA response</td>
+</tr>
+<tr>
+<td class="id">V27</td>
+<td>The Register — Lovable app exposed 18K users</td>
+<td><a target="_blank" href="https://www.theregister.com/2026/02/27/lovable_app_vulnerabilities">https://www.theregister.com/2026/02/27/lovable_app_vulnerabilities</a></td>
+<td>Journalism</td>
+<td>Feb 2026</td>
+</tr>
+<tr>
+<td class="id">V28</td>
+<td>The Next Web — Lovable exposed for 48 days</td>
+<td><a target="_blank" href="https://thenextweb.com/news/lovable-vibe-coding-security-crisis-exposed">https://thenextweb.com/news/lovable-vibe-coding-security-crisis-exposed</a></td>
+<td>Journalism</td>
+<td>BOLA timeline</td>
+</tr>
+<tr>
+<td class="id">V29</td>
+<td>SentinelOne — CVE-2025-48757</td>
+<td><a target="_blank" href="https://www.sentinelone.com/vulnerability-database/cve-2025-48757/">https://www.sentinelone.com/vulnerability-database/cve-2025-48757/</a></td>
+<td>Registry</td>
+<td>Lovable RLS</td>
+</tr>
+<tr>
+<td class="id">V30</td>
+<td>Wiz — Critical vulnerability in Base44</td>
+<td><a target="_blank" href="https://wiz.io/blog/critical-vulnerability-base44">https://wiz.io/blog/critical-vulnerability-base44</a></td>
+<td>Security research</td>
+<td>Auth bypass on private apps</td>
+</tr>
+<tr>
+<td class="id">V31</td>
+<td>SecurityWeek — Base44 flaw</td>
+<td><a target="_blank" href="https://www.securityweek.com/flaw-in-vibe-coding-platform-base44-exposed-private-enterprise-applications/">https://www.securityweek.com/flaw-in-vibe-coding-platform-base44-exposed-private-enterprise-applications/</a></td>
+<td>Journalism</td>
+<td>Coverage</td>
+</tr>
+<tr>
+<td class="id">V32</td>
+<td>Vercel — April 2026 security incident bulletin</td>
+<td><a target="_blank" href="https://vercel.com/kb/bulletin/vercel-april-2026-security-incident">https://vercel.com/kb/bulletin/vercel-april-2026-security-incident</a></td>
+<td>Vendor bulletin</td>
+<td>Non-sensitive env vars read; closed 16 Oct</td>
+</tr>
+<tr>
+<td class="id">V33</td>
+<td>BleepingComputer — Vercel confirms breach</td>
+<td><a target="_blank" href="https://www.bleepingcomputer.com/news/security/vercel-confirms-breach-as-hackers-claim-to-be-selling-stolen-data/">https://www.bleepingcomputer.com/news/security/vercel-confirms-breach-as-hackers-claim-to-be-selling-stolen-data/</a></td>
+<td>Journalism</td>
+<td>Coverage</td>
+</tr>
+<tr>
+<td class="id">V34</td>
+<td>Vercel — v0 vibe coding securely</td>
+<td><a target="_blank" href="https://vercel.com/blog/v0-vibe-coding-securely">https://vercel.com/blog/v0-vibe-coding-securely</a></td>
+<td>Vendor blog</td>
+<td>Blocks deployments with exposed secrets (vendor claim)</td>
+</tr>
+<tr>
+<td class="id">V35</td>
+<td>Bolt — Security audit on publish</td>
+<td><a target="_blank" href="https://bolt.new/blog/security-audit-on-publish">https://bolt.new/blog/security-audit-on-publish</a></td>
+<td>Vendor blog</td>
+<td>Publish-time audit</td>
+</tr>
+</tbody>
+</table>
+<h2 id="s2-mcp-documentation">MCP documentation</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Source</th>
+<th>URL</th>
+<th>Finding</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="id">M1</td>
+<td>Cursor — MCP</td>
+<td><a target="_blank" href="https://cursor.com/docs/context/mcp">https://cursor.com/docs/context/mcp</a></td>
+<td>Remote + stdio, OAuth (static/DCR), approval by default</td>
+</tr>
+<tr>
+<td class="id">M2</td>
+<td>Antigravity — MCP</td>
+<td><a target="_blank" href="https://antigravity.google/docs/mcp">https://antigravity.google/docs/mcp</a></td>
+<td>mcp_config.json, serverUrl, OAuth DCR, Ask mode default</td>
+</tr>
+<tr>
+<td class="id">M3</td>
+<td>Devin Desktop — MCP</td>
+<td><a target="_blank" href="https://docs.devin.ai/desktop/cascade/mcp">https://docs.devin.ai/desktop/cascade/mcp</a></td>
+<td>stdio/Streamable HTTP/SSE, OAuth, registries</td>
+</tr>
+<tr>
+<td class="id">M4</td>
+<td>Kiro — MCP configuration</td>
+<td><a target="_blank" href="https://kiro.dev/docs/mcp/configuration/">https://kiro.dev/docs/mcp/configuration/</a></td>
+<td>Workspace/user mcp.json, OAuth DCR</td>
+</tr>
+<tr>
+<td class="id">M5</td>
+<td>Kiro — MCP governance</td>
+<td><a target="_blank" href="https://kiro.dev/docs/enterprise/governance/mcp/">https://kiro.dev/docs/enterprise/governance/mcp/</a></td>
+<td>Admin allow-list</td>
+</tr>
+<tr>
+<td class="id">M6</td>
+<td>OpenAI — Codex MCP</td>
+<td><a target="_blank" href="https://developers.openai.com/codex/mcp">https://developers.openai.com/codex/mcp</a></td>
+<td>(Phase 1 O1)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="s2-community-and-product-experience">Community and product experience</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Source</th>
+<th>URL</th>
+<th>Finding</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="id">C1</td>
+<td>Cursor forum — "The New Pricing System is Insane"</td>
+<td><a target="_blank" href="https://forum.cursor.com/t/the-new-pricing-system-is-insane-a-main-reason-i-ll-switch-platforms/135489">https://forum.cursor.com/t/the-new-pricing-system-is-insane-a-main-reason-i-ll-switch-platforms/135489</a></td>
+<td>Pricing frustration</td>
+</tr>
+<tr>
+<td class="id">C2</td>
+<td>Cursor forum — "Now we have much stricter usage limits"</td>
+<td><a target="_blank" href="https://forum.cursor.com/t/now-we-have-much-stricter-usage-limits/152209">https://forum.cursor.com/t/now-we-have-much-stricter-usage-limits/152209</a></td>
+<td>Limits</td>
+</tr>
+<tr>
+<td class="id">C3</td>
+<td>OpenAI forum — Codex Rate Limits Discussion Thread</td>
+<td><a target="_blank" href="https://community.openai.com/t/codex-rate-limits-discussion-thread/1378553">https://community.openai.com/t/codex-rate-limits-discussion-thread/1378553</a></td>
+<td>Plus limit complaints</td>
+</tr>
+<tr>
+<td class="id">C4</td>
+<td>OpenAI forum — April limits make Codex unusable</td>
+<td><a target="_blank" href="https://community.openai.com/t/new-usage-limits-in-april-makes-codex-unusable-for-average-developers/1379568">https://community.openai.com/t/new-usage-limits-in-april-makes-codex-unusable-for-average-developers/1379568</a></td>
+<td>Limits</td>
+</tr>
+<tr>
+<td class="id">C5</td>
+<td>OpenAI forum — Codex limits after GPT-5.6 (Plus)</td>
+<td><a target="_blank" href="https://community.openai.com/t/confused-about-codex-limit-usage-after-gpt-5-6-release-plus-plan/1388758">https://community.openai.com/t/confused-about-codex-limit-usage-after-gpt-5-6-release-plus-plan/1388758</a></td>
+<td>Limit consumption</td>
+</tr>
+<tr>
+<td class="id">C6</td>
+<td>Google forum — Antigravity quota 10-day lockout</td>
+<td><a target="_blank" href="https://discuss.ai.google.dev/t/google-ai-pro-subscription-antigravity-quota-not-working-as-advertised-10-day-lockout-instead-of-5-hour-reset/118505">https://discuss.ai.google.dev/t/google-ai-pro-subscription-antigravity-quota-not-working-as-advertised-10-day-lockout-instead-of-5-hour-reset/118505</a></td>
+<td>Quota lockouts</td>
+</tr>
+<tr>
+<td class="id">C7</td>
+<td>Google forum — Why quotas are not resetting</td>
+<td><a target="_blank" href="https://discuss.ai.google.dev/t/here-is-why-your-quotas-are-not-resetting/133465">https://discuss.ai.google.dev/t/here-is-why-your-quotas-are-not-resetting/133465</a></td>
+<td>Weekly limits</td>
+</tr>
+<tr>
+<td class="id">C8</td>
+<td>Devin docs — Cascade</td>
+<td><a target="_blank" href="https://docs.devin.ai/desktop/cascade">https://docs.devin.ai/desktop/cascade</a></td>
+<td>Cascade legacy/retired</td>
+</tr>
+<tr>
+<td class="id">C9</td>
+<td>MemoryLake — Devin Desktop removed Cascade</td>
+<td><a target="_blank" href="https://www.memorylake.ai/ko/blogs/devin-desktop-removed-cascade">https://www.memorylake.ai/ko/blogs/devin-desktop-removed-cascade</a></td>
+<td>3.9.19 release (secondary)</td>
+</tr>
+<tr>
+<td class="id">C10</td>
+<td>danilchenko.dev — Devin Desktop review</td>
+<td><a target="_blank" href="https://www.danilchenko.dev/posts/devin-desktop-review/">https://www.danilchenko.dev/posts/devin-desktop-review/</a></td>
+<td>Devin Local comparable experience</td>
+</tr>
+<tr>
+<td class="id">C11</td>
+<td>InfoQ — Kiro spec-driven agent</td>
+<td><a target="_blank" href="https://infoq.com/news/2025/08/aws-kiro-spec-driven-agent">https://infoq.com/news/2025/08/aws-kiro-spec-driven-agent</a></td>
+<td>HN users: specs slowed some down</td>
+</tr>
+<tr>
+<td class="id">C12</td>
+<td>Lovable FAQ — Error loops &amp; wasted credits</td>
+<td><a target="_blank" href="https://lovable.dev/faq/ai-agent/errors/wasted-credits-bugs">https://lovable.dev/faq/ai-agent/errors/wasted-credits-bugs</a></td>
+<td>"Try to fix" free (vendor)</td>
+</tr>
+<tr>
+<td class="id">C13</td>
+<td>Trustpilot — Lovable reviews</td>
+<td><a target="_blank" href="https://uk.trustpilot.com/review/lovable.dev?page=3">https://uk.trustpilot.com/review/lovable.dev?page=3</a></td>
+<td>Credit-burn complaints</td>
+</tr>
+<tr>
+<td class="id">C14</td>
+<td>InfoWorld — Hands on with Antigravity 2</td>
+<td><a target="_blank" href="https://www.infoworld.com/article/4234567/hands-on-with-antigravity-2-no-ide-just-agent-chat.html">https://www.infoworld.com/article/4234567/hands-on-with-antigravity-2-no-ide-just-agent-chat.html</a></td>
+<td>Desktop app lacks code editor</td>
+</tr>
+<tr>
+<td class="id">C15</td>
+<td>awesomeagents — Antigravity 2.0 review</td>
+<td><a target="_blank" href="https://awesomeagents.ai/reviews/review-google-antigravity-2/">https://awesomeagents.ai/reviews/review-google-antigravity-2/</a></td>
+<td>"Rocky launch"</td>
+</tr>
+<tr>
+<td class="id">C16</td>
+<td>Built In — Claude Code vs Codex vs Cursor vs Copilot</td>
+<td><a target="_blank" href="https://builtin.com/articles/claude-code-codex-cursor-github-copilot-comparison">https://builtin.com/articles/claude-code-codex-cursor-github-copilot-comparison</a></td>
+<td>Six-month comparison (written)</td>
+</tr>
+<tr>
+<td class="id">C17</td>
+<td>Morph — Cursor vs Claude Code vs Codex</td>
+<td><a target="_blank" href="https://www.morphllm.com/comparisons/cursor-vs-claude-code-vs-codex">https://www.morphllm.com/comparisons/cursor-vs-claude-code-vs-codex</a></td>
+<td>IDE vs terminal vs cloud sandbox framing</td>
+</tr>
+</tbody>
+</table>
+<h2 id="s2-independent-research">Independent research</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Source</th>
+<th>URL</th>
+<th>Finding</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="id">R1</td>
+<td>Veracode — 2025 GenAI code security press release</td>
+<td><a target="_blank" href="https://www.veracode.com/press-release/ai-generated-code-poses-major-security-risks-in-nearly-half-of-all-development-tasks-veracode-research-reveals/">https://www.veracode.com/press-release/ai-generated-code-poses-major-security-risks-in-nearly-half-of-all-development-tasks-veracode-research-reveals/</a></td>
+<td>45% insecure choices</td>
+</tr>
+<tr>
+<td class="id">R2</td>
+<td>Veracode — Oct 2026 update</td>
+<td><a target="_blank" href="https://veracode.com/press-release/veracode-finds-first-meaningful-gain-in-ai-code-security-since-2025-as-average-pass-rate-hits-62">https://veracode.com/press-release/veracode-finds-first-meaningful-gain-in-ai-code-security-since-2025-as-average-pass-rate-hits-62</a></td>
+<td>Pass rate 62%; weakest 44–50% vulnerable</td>
+</tr>
+<tr>
+<td class="id">R3</td>
+<td>METR — Early-2025 experienced OS developer study</td>
+<td><a target="_blank" href="https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/">https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/</a></td>
+<td>19% slower</td>
+</tr>
+<tr>
+<td class="id">R4</td>
+<td>METR — Feb 2026 uplift update</td>
+<td><a target="_blank" href="https://metr.org/blog/2026-02-24-uplift-update/">https://metr.org/blog/2026-02-24-uplift-update/</a></td>
+<td>Likely faster now; selection effects</td>
+</tr>
+</tbody>
+</table></section></body></html>
